@@ -10,7 +10,7 @@ aliases:
   - /gunluk/istinat-duvari-stabilite/
 ---
 
-Ben Abdulbaki Atakan. ATA CAD'i tek başıma geliştiriyorum. Altyapı mühendisliği geçmişim ve CAD yazılımı geliştirme deneyimim programın temelini oluşturuyor.
+Ben Abdulbaki Atakan, harita mühendisiyim. ATA CAD'i tek başıma geliştiriyorum. Altyapı projelerindeki saha deneyimim ve CAD yazılımı geliştirme birikimim programın temelini oluşturuyor.
 
 ## Neden bir CAD platformu
 

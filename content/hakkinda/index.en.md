@@ -4,7 +4,7 @@ url: "/en/about/"
 description: "Who develops ATA CAD, why a CAD platform was written and how the work is done."
 ---
 
-I am Abdulbaki Atakan. I develop ATA CAD on my own. My background in infrastructure engineering and my experience in developing CAD software form the foundation of the program.
+I am Abdulbaki Atakan, a geomatics engineer. I develop ATA CAD on my own. My field experience on infrastructure projects and my background in developing CAD software form the foundation of the program.
 
 ## Why a CAD platform
 
