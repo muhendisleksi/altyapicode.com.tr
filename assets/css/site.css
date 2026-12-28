@@ -82,8 +82,8 @@ p{margin:0}
 
 /* ── giriş ── */
 .giris{position:relative;overflow:hidden;border-bottom:1px solid var(--cizgi)}
-/* Sahne (giris.js) sağda, çerçevesiz: filmin zemini sayfanın zeminidir. Tur sırasında blok başlığa değmesin diye sağdan %5 taşar. */
-.giris-sahne{position:absolute;z-index:1;inset:40px -5% 18px auto;width:61%;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;outline-offset:-4px}
+/* Sahne (giris.js) sağda, çerçevesiz: filmin zemini sayfanın zeminidir. Genişlik, tur sırasında blok ne başlığa değsin ne sağda kesilsin diye seçildi. */
+.giris-sahne{position:absolute;z-index:1;inset:40px -1% 18px auto;width:57%;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;outline-offset:-4px}
 .giris-sahne.tutuldu{cursor:grabbing}
 .giris-sahne video{position:absolute;left:0;top:50%;width:100%;height:auto;aspect-ratio:1440/952;transform:translateY(-50%);pointer-events:none}
 .giris-sahne>#sahne-tur{opacity:0;transition:opacity .25s}
