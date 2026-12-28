@@ -1,0 +1,145 @@
+# Yenilikler kayıtları. one_cikan: ana sayfadaki altı kart (dosya sırasıyla). surum: özelliğin geleceği sürüm.
+- kod: "isik"
+  ay: "2026-11"
+  alan: "3b"
+  surum: "1.0.4"
+  one_cikan: true
+  sekil: "img/sekil/n01.jpg"
+  tr: { baslik: "Render görünümü", yazi: "Güneş, düşen gölge ve gök ışığı. Modeli programın içinde ışığıyla görürsünüz." }
+  en: { baslik: "Render view", yazi: "Sun, cast shadows and sky light. You see the model in its light inside the program." }
+- kod: "bitki"
+  ay: "2026-12"
+  alan: "3b"
+  surum: "1.0.4"
+  one_cikan: true
+  sekil: "img/sekil/n02.jpg"
+  tr: { baslik: "Ağaç, çalı ve çim", yazi: "Yeşil alan çimle, çalı alanı çalıyla dolar. Ağaçlar yapraklı ve gölgeli." }
+  en: { baslik: "Trees, shrubs and grass", yazi: "Green areas fill with grass, shrub areas with shrubs. Trees have leaves and cast shadows." }
+- kod: "kesit-zemin"
+  ay: "2026-11"
+  alan: "kesit"
+  surum: "1.0.4"
+  one_cikan: true
+  sekil: "img/sekil/n03.jpg"
+  tr: { baslik: "Kesitte zemin", yazi: "3B kesitte toprak dolu görünür: tabakalar, yol ve gömülü yapı aynı yüzde." }
+  en: { baslik: "Ground in section", yazi: "The soil appears solid in the 3D section: strata, road and buried structure on the same face." }
+- kod: "ag-govde"
+  ay: "2026-12"
+  alan: "altyapi"
+  surum: "1.0.4"
+  one_cikan: true
+  sekil: "img/sekil/n04.jpg"
+  tr: { baslik: "Gerçek gövdeli boru ve baca", yazi: "Ağlar 3B'de dokulu görünür. Çakışma, bacanın ve borunun gerçek gövdesinden bulunur." }
+  en: { baslik: "Pipes and manholes with real bodies", yazi: "Networks appear textured in 3D. Clashes are found from the actual bodies of manholes and pipes." }
+- kod: "refuj"
+  ay: "2026-12"
+  alan: "yol"
+  surum: "1.0.4"
+  one_cikan: true
+  sekil: "img/sekil/n05.jpg"
+  tr: { baslik: "Refüjlü kavşak", yazi: "Refüjlü ve kaldırımlı yollarda T, dört kollu ve dönel kavşak; ada ve bordürleriyle." }
+  en: { baslik: "Intersections with medians", yazi: "T, four-arm and roundabout on roads with medians and pavements, with their islands and kerbs." }
+- kod: "olcu-3b"
+  ay: "2026-12"
+  alan: "3b"
+  surum: "1.0.4"
+  one_cikan: true
+  sekil: "img/sekil/n06.jpg"
+  tr: { baslik: "3B'de ölçü verme", yazi: "Yüzü tutup çekin ya da ölçüyü yazın. Plana dönmeden düzenlersiniz." }
+  en: { baslik: "Dimensions in 3D", yazi: "Pull a face or type the measure. You edit without going back to the plan." }
+- kod: "sahne-kazi"
+  ay: "2026-12"
+  alan: "3b"
+  surum: "1.0.4"
+  tr: { baslik: "Sahnede platform, şev ve kazı", yazi: "Kazı ve platform 3B görünümden çıkmadan kurulur." }
+  en: { baslik: "Platform, slope and excavation in the scene", yazi: "Built without leaving the 3D view." }
+- kod: "hat-duvar"
+  ay: "2026-12"
+  alan: "3b"
+  surum: "1.0.4"
+  tr: { baslik: "Hattan istinat duvarı", yazi: "Çizgi seçilir, duvar gövdesi ve temeliyle kurulur." }
+  en: { baslik: "Retaining wall from a line", yazi: "Pick a line; the wall is built with its body and footing." }
+- kod: "giydirme-cephe"
+  ay: "2026-11"
+  alan: "3b"
+  surum: "1.0.4"
+  tr: { baslik: "Giydirme cephe, aks ve çatı", yazi: "Mimari elemanlar modele eklendi." }
+  en: { baslik: "Curtain wall, grid and roof", yazi: "Architectural elements added to the model." }
+- kod: "kapi-merdiven"
+  ay: "2026-12"
+  alan: "3b"
+  surum: "1.0.4"
+  tr: { baslik: "Kapı, merdiven ve korkuluk ayrıntısı", yazi: "Yakından bakınca kasa, basamak ve çubuklar görünür." }
+  en: { baslik: "Door, stair and railing detail", yazi: "Frames, steps and bars appear up close." }
+- kod: "donel-kavsak"
+  ay: "2026-11"
+  alan: "yol"
+  surum: "1.0.4"
+  tr: { baslik: "İki şeritli dönel kavşak", yazi: "Kol ağızlarındaki şerit çizgileriyle." }
+  en: { baslik: "Two-lane roundabout", yazi: "With lane markings at the arms." }
+- kod: "cizgiden-ada"
+  ay: "2026-12"
+  alan: "yol"
+  surum: "1.0.4"
+  tr: { baslik: "Çizgiden ada", yazi: "Kapalı çizgi bordürlü çim adaya döner." }
+  en: { baslik: "Island from a line", yazi: "A closed line becomes a kerbed grass island." }
+- kod: "duvar-profili"
+  ay: "2026-11"
+  alan: "yol"
+  surum: "1.0.4"
+  tr: { baslik: "Duvar boy profili", yazi: "Duvarın üst ve temel kotları boy profilinde." }
+  en: { baslik: "Wall longitudinal profile", yazi: "Top and footing levels along the wall." }
+- kod: "palyeli-hendek"
+  ay: "2026-12"
+  alan: "altyapi"
+  surum: "1.0.4"
+  tr: { baslik: "Palyeli hendek", yazi: "Sağ ve sol duvar ayrı ölçülerle, sahanlıklarıyla." }
+  en: { baslik: "Benched trench", yazi: "Left and right walls with their own dimensions and benches." }
+- kod: "excel-rapor"
+  ay: "2026-12"
+  alan: "altyapi"
+  surum: "1.0.4"
+  tr: { baslik: "Excel proje raporu", yazi: "Ağ ve hendek kübajı sonuçları Excel dosyasında." }
+  en: { baslik: "Excel project report", yazi: "Network and trench volume results in an Excel file." }
+- kod: "ortak-kesit"
+  ay: "2026-11"
+  alan: "kesit"
+  surum: "1.0.4"
+  tr: { baslik: "Ortak en kesit", yazi: "Yol, bina, ağ ve arazi tek kesitte; üç çizim stiliyle." }
+  en: { baslik: "Combined cross-section", yazi: "Road, building, network and terrain in one section, in three drawing styles." }
+- kod: "kesit-sondaj"
+  ay: "2026-11"
+  alan: "kesit"
+  surum: "1.0.4"
+  tr: { baslik: "Kesitte sondaj", yazi: "Tabakalar ve yeraltı suyu kesit hattında görünür." }
+  en: { baslik: "Boreholes in section", yazi: "Strata and groundwater appear along the section line." }
+- kod: "yapi-cakisma"
+  ay: "2026-11"
+  alan: "analiz"
+  surum: "1.0.4"
+  tr: { baslik: "Yapılar arası çakışma", yazi: "Kazık, temel, duvar, boru ve baca birlikte taranır." }
+  en: { baslik: "Clashes between structures", yazi: "Piles, footings, walls, pipes and manholes are scanned together." }
+- kod: "revizyon-farki"
+  ay: "2026-12"
+  alan: "analiz"
+  surum: "1.0.4"
+  tr: { baslik: "Revizyon farkı", yazi: "İki revizyon arasında değişen yer planda ve 3B'de." }
+  en: { baslik: "Revision difference", yazi: "What changed between two revisions, in plan and in 3D." }
+- kod: "bitmis-zemin"
+  ay: "2026-12"
+  alan: "analiz"
+  surum: "1.0.4"
+  tr: { baslik: "Bitmiş zemin yüzeyi", yazi: "Paftadaki kotlardan yüzey." }
+  en: { baslik: "Finished ground surface", yazi: "A surface from the levels on the sheet." }
+- kod: "secim-toplami"
+  ay: "2026-12"
+  alan: "cekirdek"
+  surum: "1.0.4"
+  tr: { baslik: "Seçim toplamı", yazi: "Seçilen çizgi ve alanların toplamı anında." }
+  en: { baslik: "Selection totals", yazi: "Total length and area of what you select, instantly." }
+- kod: "baslangic-ekrani"
+  ay: "2026-12"
+  alan: "cekirdek"
+  surum: "1.0.4"
+  tr: { baslik: "Yeni başlangıç ekranı", yazi: "Son projeler küçük resimleriyle; klasörde çizim önizlemesi." }
+  en: { baslik: "New start screen", yazi: "Recent projects with thumbnails; drawing previews in the folder." }

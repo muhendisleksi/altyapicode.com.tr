@@ -1,0 +1,31 @@
+{{- /* Döndürülen model bölümü. Girdi: sayfa */ -}}
+{{- $dil := site.Language.Lang }}
+{{- $bin := resources.Get "model/villa.bin" | fingerprint }}
+<section class="blok ajan" id="cevir"><div class="ic">
+  <div class="blok-bas" data-ata-durak data-ata-ifade="heyecan">
+    {{- if ne .Params.ustEtiket (i18n "ajan.etiket") }}
+    <span class="ust-etiket">{{ i18n "ajan.etiket" }}</span>
+    {{- end }}
+    <h2>{{ i18n "model.baslik" }}</h2>
+    <p>{{ i18n "model.metin" }}</p>
+  </div>
+  <div class="model-izgara">
+    <figure><div id="model" data-model="{{ $bin.RelPermalink }}" data-hata="{{ i18n "model.hata" }}">
+      {{ partial "gorsel.html" (dict "dosya" "img/sekil/z01.png" "alt" (i18n "ajan.sekilAlt")) }}
+      <canvas tabindex="0" role="img" aria-label="{{ i18n "model.ad" }}"></canvas>
+      <span id="model-ipucu">{{ i18n "model.ipucu" }}</span>
+      <div class="kat-dugme" role="group" aria-label="{{ i18n "model.kat" }}"><button type="button" data-kat="butun" aria-pressed="true">{{ i18n "model.butun" }}</button><button type="button" data-kat="ust" aria-pressed="false">{{ i18n "model.ust" }}</button><button type="button" data-kat="zemin" aria-pressed="false">{{ i18n "model.zemin" }}</button><button type="button" data-kat="bodrum" aria-pressed="false">{{ i18n "model.bodrum" }}</button><span class="bosluk"></span><button type="button" data-yakin="0.8" aria-label="{{ i18n "model.yakinlas" }}">+</button><button type="button" data-yakin="1.25" aria-label="{{ i18n "model.uzaklas" }}">−</button></div></div>
+      <figcaption><b>Zeytinli Ev</b> <span id="model-durum">{{ i18n "model.durum" }}</span></figcaption></figure>
+    <div class="sutun">
+      <div class="istem"><header><span>{{ i18n "ajan.istem" }}</span></header>
+        <p>{{ i18n "ajan.istemMetin" }}</p></div>
+      <ul class="guvence">
+        {{- range index site.Data.anasayfa.guvence $dil | default site.Data.anasayfa.guvence.tr }}
+        <li>{{ . }}</li>
+        {{- end }}
+      </ul>
+      {{- $yz := partial "bag.html" "/yapay-zeka" }}
+      {{- if and $yz (ne $yz .RelPermalink) }}<a class="ok-bag" href="{{ $yz }}">{{ i18n "ajan.sayfa" }} →</a>{{ end }}
+    </div>
+  </div>
+</div></section>

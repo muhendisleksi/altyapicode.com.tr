@@ -1,0 +1,10 @@
+{{- $dil := site.Language.Lang }}
+<div class="serit-bas"><p class="sayi-satir"><b>{{ site.Data.anasayfa.bulguSayisi }}</b> {{ i18n "analiz.sayi" }}</p>
+  <div class="serit-ok"><button type="button" data-serit="-1" aria-label="{{ i18n "analiz.onceki" }}">←</button><button type="button" data-serit="1" aria-label="{{ i18n "analiz.sonraki" }}">→</button></div></div>
+<div id="bulgular" tabindex="0" aria-label="{{ i18n "analiz.serit" }}">
+  {{- range index site.Data.anasayfa.bulgular $dil | default site.Data.anasayfa.bulgular.tr }}
+  {{- $poster := "" }}
+  {{- with resources.Get (printf "img/film/%s.jpg" .kod) }}{{ $poster = .RelPermalink }}{{ end }}
+  <figure><video data-oto muted loop playsinline preload="none" poster="{{ $poster }}" src="{{ site.Params.medyaKoku }}bulgu/{{ .kod }}.v1.mp4"></video><figcaption>{{ .yazi }}</figcaption></figure>
+  {{- end }}
+</div>

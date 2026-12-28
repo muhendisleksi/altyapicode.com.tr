@@ -37,6 +37,7 @@ bolumler:
       - { ad: "Data", yazi: "From Excel, CSV and AGS4 files" }
       - { ad: "Columns on the profile", yazi: "Stratum, SPT and groundwater in each borehole column" }
       - { ad: "Stratum surface", yazi: "A stratum surface is built between boreholes" }
+      - { ad: "Strata in section", yazi: "Strata and groundwater in the cross-section", surum: "1.0.4" }
     sekil:
       dosya: "img/sekil/y02.png"
       alt: "Eight borehole columns on a longitudinal profile: stratum hatches, stratum boundaries between boreholes and the groundwater line"
@@ -67,6 +68,7 @@ bolumler:
       - { ad: "Longitudinal profile", yazi: "On the terrain profile" }
       - { ad: "Design profile", yazi: "Together with the vertical curve" }
       - { ad: "Superelevation band", yazi: "Below the profile, by chainage" }
+      - { ad: "Wall profile", yazi: "Top and footing levels of the wall", surum: "1.0.4" }
     sekil:
       dosya: "img/sekil/y08.png"
       alt: "Longitudinal profile: terrain line and design profile; below, level, chainage, horizontal and vertical geometry and superelevation bands"
@@ -85,12 +87,23 @@ bolumler:
     metin: "When the alignment, design profile and typical section come together, the 3D road model, the corridor, is created."
     maddeler:
       - { ad: "3D model", yazi: "Lanes, pavement, slope and wall sit on the terrain" }
-      - { ad: "Intersection", yazi: "At-grade intersection and roundabout" }
       - { ad: "Corridor surface", yazi: "Surfaces and lines are extracted from the corridor" }
     sekil:
       dosya: "img/sekil/y10.png"
       alt: "Road corridor close up: lanes, cycle path, pavement, cut wall and slope"
       not: "Corridor close up · cut section with a wall"
+  - baslik: "Intersections"
+    metin: "At-grade intersections and roundabouts are built from two alignments."
+    maddeler:
+      - { ad: "At-grade", yazi: "T and four-arm" }
+      - { ad: "Roundabout", yazi: "With its central island and arms" }
+      - { ad: "Roads with medians", yazi: "Median, islands and kerbs continue through the intersection", surum: "1.0.4" }
+      - { ad: "Two lanes", yazi: "Two-lane roundabout and markings at the arms", surum: "1.0.4" }
+    sekil:
+      dosya: "img/sekil/n05.jpg"
+      alt: "Four-arm intersection on divided roads: grass median, rounded median end, pavement and markings"
+      not: "Four-arm intersection with medians"
+      surum: "1.0.4"
   - baslik: "Earthwork volumes"
     metin: "Cut and fill volumes are calculated from the road model."
     maddeler:

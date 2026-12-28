@@ -12,23 +12,64 @@
     {{- end }}
   </div>
 
+  {{- with .Params.parcalar }}
+  {{- range . }}
+  {{- if eq . "model" }}
+  {{ partial "model.html" $ }}
+  {{- else if eq . "ata-sor" }}
+  {{ partial "ata-sor.html" (dict "sayfa" $ "kutular" true "baslik" "") }}
+  {{- end }}
+  {{- end }}
+  {{- if or (in . "analiz-akis") (in . "bulgular") }}
+  <section class="blok"><div class="ic">
+    {{- range . }}
+    {{- if eq . "analiz-akis" }}
+    {{ partial "analiz-akis.html" $ }}
+    {{- else if eq . "bulgular" }}
+    {{ partial "bulgular.html" $ }}
+    {{- end }}
+    {{- end }}
+  </div></section>
+  {{- end }}
+  {{- end }}
+
+  {{- with .Params.video }}
+  {{- with partial "video-kaydi.html" (dict "kod" .) }}
+  <section class="blok"><div class="ic">
+    <div class="uzun-video">
+      {{ partial "oynatici.html" (dict "v" . "ad" .baslik) }}
+      <div class="metin">
+        <h3>{{ .baslik }}</h3>
+        <p class="soluk">{{ .yazi }}</p>
+        {{- with .tur }}<span class="kunye-satir">{{ . }}</span>{{ end }}
+      </div>
+    </div>
+  </div></section>
+  {{- end }}
+  {{- end }}
+
   {{- with .Params.bolumler }}
   <section class="blok bolumler"><div class="ic">
     {{- $ters := 0 }}
     {{- range $i, $b := . }}
     {{- $sinif := "tek" }}
-    {{- if $b.sekil }}
+    {{- $sekil := $b.sekil }}
+    {{- if and $sekil $sekil.bekliyor }}
+    {{- if not (resources.Get $sekil.dosya) }}{{ $sekil = false }}{{ end }}
+    {{- end }}
+    {{- if $sekil }}
     {{- $ters = add $ters 1 }}
     {{- $sinif = cond (modBool $ters 2) "ters" "" }}
     {{- end }}
     <div class="alan {{ $sinif }}" id="{{ $b.baslik | anchorize }}">
       <div class="metin">
         <h2>{{ $b.baslik }}</h2>
+        {{- partial "etiket.html" (dict "durum" $b.durum "surum" $b.surum "sessiz" true) }}
         {{- with $b.metin }}<p class="soluk">{{ . }}</p>{{ end }}
         {{- with $b.maddeler }}
         <ul>
           {{- range . }}
-          <li><b>{{ .ad }}</b><span>{{ .yazi }}</span></li>
+          <li><b>{{ .ad }}</b><span>{{ .yazi }}{{ with partial "etiket.html" (dict "durum" .durum "surum" .surum "sessiz" true) }} {{ . }}{{ end }}</span></li>
           {{- end }}
         </ul>
         {{- end }}
@@ -61,8 +102,8 @@
         </ol>
         {{- end }}
       </div>
-      {{- with $b.sekil }}
-      {{ partial "sekil.html" (dict "sayfa" $ "dosya" .dosya "alt" .alt "not" .not) }}
+      {{- with $sekil }}
+      {{ partial "sekil.html" (dict "sayfa" $ "dosya" .dosya "alt" .alt "not" .not "surum" .surum) }}
       {{- end }}
     </div>
     {{- end }}
@@ -76,7 +117,7 @@
       <thead><tr><th>{{ i18n "teslim.sutun1" }}</th><th>{{ i18n "teslim.sutun2" }}</th></tr></thead>
       <tbody>
         {{- range . }}
-        <tr><td>{{ .ad }}</td><td>{{ .bicim }}</td></tr>
+        <tr><td>{{ .ad }}</td><td>{{ .bicim }}{{ with partial "etiket.html" (dict "durum" .durum "surum" .surum "sessiz" true) }} {{ . }}{{ end }}</td></tr>
         {{- end }}
       </tbody>
     </table></div></div>

@@ -10,6 +10,18 @@ kapakSekil:
   alt: "Two towers, podium and landscape; ATA CAD 3D model"
   not: "Erguvan · two towers, 96 apartments, podium and landscape"
 bolumler:
+  - baslik: "Render view and planting"
+    surum: "1.0.4"
+    metin: "Sun, cast shadows and sky light are computed inside the program. Green areas fill with grass, shrub areas with shrubs."
+    maddeler:
+      - { ad: "Light", yazi: "Sun by date and time, light from the sky" }
+      - { ad: "Planting", yazi: "Trees with leaves, shrubs and grass" }
+      - { ad: "Detail", yazi: "Doors, stairs and railings up close" }
+    sekil:
+      dosya: "img/sekil/n01.jpg"
+      alt: "Seaside pavilion with a wave roof, in sun and shadow; 3D view"
+      not: "Render view, from inside the program"
+      surum: "1.0.4"
   - baslik: "Structure"
     metin: "Building elements are drawn in 3D and distributed over the storeys."
     maddeler:
@@ -40,10 +52,19 @@ bolumler:
       - { ad: "Component library", yazi: "Furniture, trees and fixtures are placed" }
       - { ad: "Model import", yazi: "glTF, OBJ and STL files" }
       - { ad: "Extraction from plan", yazi: "Walls, columns and openings from a floor plan drawing" }
+      - { ad: "Dimensions in 3D", yazi: "Pull a face or type the measure", surum: "1.0.4" }
     sekil:
       dosya: "img/sekil/m03.png"
       alt: "Components in the model: a furnished house, trees, a car, a bench and lighting"
       not: "Components in the model · furniture, trees and fixtures"
+  - baslik: "Editing in 3D"
+    surum: "1.0.4"
+    metin: "Objects are selected in the 3D view; a face is pulled or its measure typed. Platforms, slopes and excavations are built without leaving the scene."
+    sekil:
+      dosya: "img/sekil/n06.jpg"
+      alt: "The top face of a mass being pulled; the label reads \"top face +0.50 m, height 2.50 m\""
+      not: "Setting a dimension in 3D"
+      surum: "1.0.4"
   - baslik: "Landscape"
     metin: "Road, car park, green area, play and sports areas sit on the terrain."
     sekil:
@@ -61,6 +82,14 @@ bolumler:
       dosya: "img/sekil/m04.png"
       alt: "Compliance result: non-compliant in red, warnings in orange; measured value, limit and source on the same row"
       not: "Compliance result · non-compliant in red"
+  - baslik: "Ground in section"
+    surum: "1.0.4"
+    metin: "The soil appears solid in the 3D section. Strata, road and buried structure are read on the same face."
+    sekil:
+      dosya: "img/sekil/n03.jpg"
+      alt: "Road cutting and buried tank in section; two soil strata shown solid"
+      not: "3D section with ground strata"
+      surum: "1.0.4"
   - baslik: "Section, floor plan, construction sequence animation"
     metin: "Section, floor plan and construction sequence animation are produced from the same model."
     sekil:

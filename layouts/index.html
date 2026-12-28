@@ -3,6 +3,7 @@
 {{- $dil := site.Language.Lang }}
 {{- $dene := partial "bag.html" "/deneme" | default "#deneme" }}
 {{- $demolar := partial "bag.html" "/demolar" }}
+{{- $sure := (index site.Data.medya_olcum "hazir-1080").sure }}
 
 <section class="giris" data-santiye-kok>
   {{- /* Betik yoksa durağan koridor görseli kalır; betik varken canlı sahne çizilir. */}}
@@ -13,13 +14,14 @@
   </div>
   {{- .Store.Add "sekilNo" 1 }}
   <div class="ic">
+    <a class="yeni-cip" href="#film" data-film-ac><i>{{ i18n "giris.cip" }}</i>{{ i18n "giris.cipMetin" (dict "sure" $sure) }}</a>
     <span class="ust-etiket">{{ i18n "giris.etiket" | safeHTML }}</span>
     <h1>{{ i18n "giris.baslik1" }}<br><em>{{ i18n "giris.baslik2" }}</em></h1>
     <p class="alt">{{ i18n "giris.alt" }}</p>
     <div class="giris-eylem">
       <div class="sira">
         <a class="dugme" href="{{ $dene }}" data-soz="{{ i18n "giris.sozDene" }}">{{ i18n "giris.dene" }}</a>
-        <a class="dugme ikincil" href="{{ $demolar | default "#videolar" }}" data-soz="{{ i18n "giris.sozVideolar" }}">{{ i18n "giris.videolar" }}</a>
+        <a class="dugme ikincil sure-dugme" href="#film" data-film-ac data-soz="{{ i18n "giris.sozFilm" (dict "sure" $sure) }}">{{ i18n "giris.film" }}</a>
       </div>
     </div>
     <div class="kunye"><span>{{ i18n "giris.surum" }} {{ site.Params.surum }}</span><span>{{ i18n "giris.isletim" }}</span><span>{{ i18n "giris.arayuz" }}</span></div>
@@ -39,6 +41,94 @@
   </div>
 </div></div>
 
+{{ partial "film.html" . }}
+
+{{ partial "ata-sor.html" (dict "sayfa" . "kutular" true "baslik" "") }}
+
+<section class="blok" id="analiz"><div class="ic">
+  <div class="blok-bas" data-ata-durak data-ata-ifade="odak">
+    <span class="ust-etiket">{{ i18n "analiz.etiket" }}</span>
+    <h2>{{ i18n "analiz.baslik" }}</h2>
+    <p>{{ i18n "analiz.metin" }}</p>
+  </div>
+  {{ partial "analiz-akis.html" . }}
+  {{ partial "bulgular.html" . }}
+  <div class="alan">
+    <div class="metin">
+      <h3>{{ i18n "analiz.listeBaslik" }}</h3>
+      <ul class="ozellik">
+        {{- range index $d.taramalar $dil | default $d.taramalar.tr }}
+        <li><b>{{ .ad }}</b>{{ partial "etiket.html" (dict "durum" .durum "surum" .surum) }}<span>{{ .yazi }}</span></li>
+        {{- end }}
+      </ul>
+    </div>
+    {{ partial "sekil.html" (dict "sayfa" . "dosya" "img/sekil/p01.png" "alt" (i18n "analiz.sekilAlt") "not" (i18n "analiz.sekilNot")) }}
+  </div>
+  {{- with partial "bag.html" "/proje-analizi" }}<a class="ok-bag" href="{{ . }}">{{ i18n "analiz.sayfa" }} →</a>{{ end }}
+</div></section>
+
+<section class="blok" id="alanlar"><div class="ic">
+  <div class="blok-bas" data-ata-durak data-ata-ifade="merak">
+    <span class="ust-etiket">{{ i18n "alanlar.etiket" }}</span>
+    <h2>{{ i18n "alanlar.baslik" }}</h2>
+    <p>{{ i18n "alanlar.metin" }}</p>
+  </div>
+  <div class="yenilik alan3 kaydir" data-ata-kenar="0.68 1">
+    {{- range index $d.alanlar $dil | default $d.alanlar.tr }}
+    {{- $sayfa := partial "bag.html" .sayfa }}
+    {{- $alt := .alt }}
+    <article id="{{ .capa }}">
+      {{- with resources.Get .dosya }}
+      {{- $k := .Resize "960x webp q82" }}
+      <img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+      {{- end }}
+      <h3>{{ if $sayfa }}<a href="{{ $sayfa }}">{{ .baslik }}</a>{{ else }}{{ .baslik }}{{ end }}</h3>
+      <p>{{ .ozet }}</p>
+      <p class="cikti3">{{ i18n "alanlar.cikti" }} {{ .cikti }}</p>
+      {{- with $sayfa }}<a class="ok-bag" href="{{ . }}">{{ i18n "ayrinti" }} →</a>{{ end }}
+    </article>
+    {{- end }}
+  </div>
+  <p class="bicim"><b>{{ i18n "teslim.baslik" }}</b> {{ i18n "teslim.metin" }} <span>DXF</span><span>XLSX</span><span>CSV</span><span>LandXML</span><span>IFC 4.3</span><span>glTF</span> {{ i18n "teslim.dwg" }}</p>
+</div></section>
+
+{{ partial "model.html" . }}
+
+{{ partial "kiyas.html" . }}
+
+<section class="blok" id="yenilikler"><div class="ic">
+  <div class="blok-bas" data-ata-durak data-ata-ifade="gulus">
+    <span class="ust-etiket">{{ i18n "yenilik.etiket" }}</span>
+    <h2>{{ i18n "yenilik.baslik" }}</h2>
+    <p>{{ i18n "yenilik.metin" }}{{ if eq (partial "surum-durumu.html" "1.0.4") "siradaki" }} {{ i18n "yenilik.bekleyen" (dict "surum" site.Params.surum) }}{{ end }}</p>
+  </div>
+  <div class="yenilik kaydir" data-ata-kenar="0.68 1">
+    {{- range where site.Data.yenilikler "one_cikan" true }}
+    {{ partial "yenilik-karti.html" . }}
+    {{- end }}
+  </div>
+  {{- with partial "bag.html" "/yenilikler" }}<a class="ok-bag" href="{{ . }}">{{ i18n "yenilik.hepsi" }} →</a>{{ end }}
+</div></section>
+
+<section class="blok" id="videolar"><div class="ic">
+  <div class="blok-bas" data-ata-durak data-ata-ifade="heyecan">
+    <span class="ust-etiket">{{ i18n "videolar.etiket" }}</span>
+    <h2>{{ i18n "videolar.baslik" }}</h2>
+    <p>{{ i18n "videolar.metin" }}</p>
+  </div>
+  <div class="videolar kaydir" data-ata-kenar="0.68 1">
+    {{- range site.Data.videolar.uzun }}
+    {{- $v := partial "video-kaydi.html" (dict "kod" .kod) }}
+    {{- $adres := "" }}
+    {{- with $demolar }}{{ $adres = printf "%s#%s" . $v.kod }}{{ end }}
+    {{- $filmAc := eq .kod "v-hazir" }}
+    {{- if $filmAc }}{{ $adres = "#film" }}{{ end }}
+    {{ partial "video-karti.html" (dict "v" $v "adres" $adres "filmAc" $filmAc) }}
+    {{- end }}
+  </div>
+  {{- with $demolar }}<a class="ok-bag" href="{{ . }}">{{ i18n "videolar.kisa" (dict "sayi" (len site.Data.videolar.kisa)) }} →</a>{{ end }}
+</div></section>
+
 <section class="blok yerli"><div class="ic">
   <div class="blok-bas" data-ata-durak data-ata-ifade="gulus">
     <span class="ust-etiket">{{ i18n "yerli.etiket" }}</span>
@@ -49,108 +139,6 @@
     {{- range index $d.yerli $dil | default $d.yerli.tr }}
     <div><strong>{{ .ad }}</strong><p>{{ .yazi }}</p></div>
     {{- end }}
-  </div>
-</div></section>
-
-<section class="blok" id="alanlar"><div class="ic">
-  <div class="blok-bas" data-ata-durak data-ata-ifade="merak">
-    <span class="ust-etiket">{{ i18n "alanlar.etiket" }}</span>
-    <h2>{{ i18n "alanlar.baslik" }}</h2>
-    <p>{{ i18n "alanlar.metin" }}</p>
-  </div>
-  {{- range $i, $a := index $d.alanlar $dil | default $d.alanlar.tr }}
-  {{- $sayfa := partial "bag.html" $a.sayfa }}
-  <div class="alan{{ if modBool (add $i 1) 2 }} ters{{ end }}" id="{{ $a.capa }}">
-    <div class="metin">
-      <h3>{{ with $sayfa }}<a href="{{ . }}">{{ $a.baslik }}</a>{{ else }}{{ $a.baslik }}{{ end }}</h3>
-      <p class="soluk">{{ $a.ozet }}</p>
-      <ul>
-        {{- range $a.satirlar }}
-        <li><b>{{ .ad }}</b><span>{{ .yazi }}</span></li>
-        {{- end }}
-      </ul>
-      <p class="cikti">{{ i18n "alanlar.cikti" }} <span>{{ $a.cikti }}</span></p>
-      {{- with $sayfa }}<a class="ok-bag" href="{{ . }}">{{ i18n "ayrinti" }} →</a>{{ end }}
-    </div>
-    {{- if gt (len $a.sekiller) 1 }}
-    <div class="ikili" data-ata-kenar>
-      {{- range $a.sekiller }}
-      {{ partial "sekil.html" (dict "sayfa" $ "dosya" .dosya "alt" .alt "not" .not) }}
-      {{- end }}
-    </div>
-    {{- else }}
-    {{- range $a.sekiller }}
-    <div data-ata-kenar>{{ partial "sekil.html" (dict "sayfa" $ "dosya" .dosya "alt" .alt "not" .not) }}</div>
-    {{- end }}
-    {{- end }}
-  </div>
-  {{- end }}
-</div></section>
-
-<section class="blok ajan" id="ajan"><div class="ic">
-  <div class="blok-bas" data-ata-durak data-ata-ifade="odak">
-    <span class="ust-etiket">{{ i18n "ajan.etiket" }}</span>
-    <h2>{{ i18n "ajan.baslik" }}</h2>
-    <p>{{ i18n "ajan.metin" }}</p>
-  </div>
-  <div class="ajan-izgara" data-ata-kenar="0.68 1">
-    <div class="sutun">
-      <div class="istem">
-        <header><span>{{ i18n "ajan.istem" }}</span><span>{{ i18n "ajan.istemYer" }}</span></header>
-        <p>{{ i18n "ajan.istemMetin" }}</p>
-        <footer>{{ i18n "ajan.istemSonuc" }}</footer>
-      </div>
-      <div class="olcu">
-        {{- range index $d.olculer $dil | default $d.olculer.tr }}
-        <div><strong>{{ .sayi }}</strong><span>{{ .yazi }}</span></div>
-        {{- end }}
-      </div>
-      <ul class="guvence">
-        {{- range index $d.guvence $dil | default $d.guvence.tr }}
-        <li>{{ . }}</li>
-        {{- end }}
-      </ul>
-      {{- with partial "bag.html" "/yapay-zeka" }}<a class="ok-bag" href="{{ . }}">{{ i18n "ajan.sayfa" }} →</a>{{ end }}
-    </div>
-    {{ partial "sekil.html" (dict "sayfa" . "dosya" "img/sekil/z01.png" "alt" (i18n "ajan.sekilAlt") "not" (i18n "ajan.sekilNot")) }}
-  </div>
-</div></section>
-
-<section class="blok" id="videolar"><div class="ic">
-  <div class="blok-bas" data-ata-durak data-ata-ifade="heyecan">
-    <span class="ust-etiket">{{ i18n "videolar.etiket" }}</span>
-    <h2>{{ i18n "videolar.baslik" }}</h2>
-    <p>{{ i18n "videolar.metin" }}</p>
-  </div>
-  <div class="videolar" data-ata-kenar="0.68 1">
-    {{- range site.Data.videolar.uzun }}
-    {{- $v := partial "video-kaydi.html" (dict "kod" .kod) }}
-    {{- $adres := "" }}
-    {{- with $demolar }}{{ $adres = printf "%s#%s" . $v.kod }}{{ end }}
-    {{ partial "video-karti.html" (dict "v" $v "adres" $adres) }}
-    {{- end }}
-  </div>
-  {{- with $demolar }}<a class="ok-bag" href="{{ . }}">{{ i18n "videolar.kisa" }} →</a>{{ end }}
-</div></section>
-
-<section class="blok" id="teslim"><div class="ic">
-  <div class="teslim">
-    <div class="sutun">
-      <div class="blok-bas" data-ata-durak data-ata-ifade="hafif">
-        <span class="ust-etiket">{{ i18n "teslim.etiket" }}</span>
-        <h2>{{ i18n "teslim.baslik" }}</h2>
-        <p>{{ i18n "teslim.metin" }}</p>
-      </div>
-      <p class="soluk">{{ i18n "teslim.dwg" }}</p>
-    </div>
-    <div class="tablo-kap"><table>
-      <thead><tr><th>{{ i18n "teslim.sutun1" }}</th><th>{{ i18n "teslim.sutun2" }}</th></tr></thead>
-      <tbody>
-        {{- range index $d.ciktilar $dil | default $d.ciktilar.tr }}
-        <tr><td>{{ .ad }}</td><td>{{ .bicim }}</td></tr>
-        {{- end }}
-      </tbody>
-    </table></div>
   </div>
 </div></section>
 

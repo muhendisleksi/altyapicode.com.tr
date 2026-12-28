@@ -7,7 +7,7 @@
 {{- range where $d.uzun "kod" .kod }}
   {{- $m := index . $dil | default .tr }}
   {{- $o := index site.Data.medya_olcum .olcum | default dict }}
-  {{- $kayit = dict "kod" .kod "kapak" .kapak "dosya" .dosya "altyazi" .altyazi "sure" $o.sure "baslik" $m.baslik "yazi" $m.yazi }}
+  {{- $kayit = dict "kod" .kod "kapak" .kapak "dosya" .dosya "altyazi" .altyazi "sure" $o.sure "baslik" $m.baslik "yazi" $m.yazi "tur" $m.tur }}
 {{- end }}
 {{- range where $d.kisa "kod" .kod }}
   {{- $o := index site.Data.medya_olcum .kod | default dict }}

@@ -9,6 +9,18 @@ kapakSekil:
   alt: "İki kule, podyum ve peyzaj; ATA CAD 3B modeli"
   not: "Erguvan · iki kule, 96 daire, podyum ve peyzaj"
 bolumler:
+  - baslik: "Render görünümü ve bitki"
+    surum: "1.0.4"
+    metin: "Güneş, düşen gölge ve gök ışığı programın içinde hesaplanır. Yeşil alan çimle, çalı alanı çalıyla dolar."
+    maddeler:
+      - { ad: "Işık", yazi: "Tarih ve saate göre güneş, gökten gelen ışık" }
+      - { ad: "Bitki", yazi: "Yapraklı ağaç, çalı ve çim" }
+      - { ad: "Ayrıntı", yazi: "Kapı, merdiven ve korkuluk yakından" }
+    sekil:
+      dosya: "img/sekil/n01.jpg"
+      alt: "Dalga çatılı sahil pavyonu, güneş ve gölgeyle; 3B görünüm"
+      not: "Render görünümü, programın içinden"
+      surum: "1.0.4"
   - baslik: "Yapı"
     metin: "Bina elemanları 3B olarak çizilir ve katlara dağılır."
     maddeler:
@@ -39,10 +51,19 @@ bolumler:
       - { ad: "Bileşen kütüphanesi", yazi: "Mobilya, ağaç ve donatı yerleştirilir" }
       - { ad: "Model içe alma", yazi: "glTF, OBJ ve STL dosyaları" }
       - { ad: "Plandan çıkarma", yazi: "Kat planı çiziminden duvar, kolon ve açıklık" }
+      - { ad: "3B'de ölçü", yazi: "Yüz tutulup çekilir ya da ölçü yazılır", surum: "1.0.4" }
     sekil:
       dosya: "img/sekil/m03.png"
       alt: "Bileşenler modelde: mobilyalı ev, ağaçlar, araç, bank ve aydınlatma"
       not: "Bileşenler modelde · mobilya, ağaç ve donatı"
+  - baslik: "3B'de düzenleme"
+    surum: "1.0.4"
+    metin: "Nesne 3B görünümde seçilir; yüzü çekilir ya da ölçüsü yazılır. Platform, şev ve kazı da sahneden çıkmadan kurulur."
+    sekil:
+      dosya: "img/sekil/n06.jpg"
+      alt: "Kütlenin üst yüzü çekiliyor; yanında \"Üst yüz +0,50 m, yükseklik 2,50 m\" yazıyor"
+      not: "3B'de ölçü verme"
+      surum: "1.0.4"
   - baslik: "Peyzaj"
     metin: "Yol, otopark, yeşil alan, oyun ve spor alanları araziye oturur."
     sekil:
@@ -60,6 +81,14 @@ bolumler:
       dosya: "img/sekil/m04.png"
       alt: "Denetim sonucu: aykırı olan kırmızı, uyarı turuncu; ölçülen değer, eşik ve kaynak aynı satırda"
       not: "Denetim sonucu · aykırı olan kırmızı"
+  - baslik: "Kesitte zemin"
+    surum: "1.0.4"
+    metin: "3B kesitte toprak dolu görünür. Tabakalar, yol ve gömülü yapı aynı kesit yüzünde okunur."
+    sekil:
+      dosya: "img/sekil/n03.jpg"
+      alt: "Yol yarması ve gömülü depo kesilmiş; iki toprak tabakası dolu görünüyor"
+      not: "3B kesit, zemin tabakalarıyla"
+      surum: "1.0.4"
   - baslik: "Kesit, kat planı, inşaat filmi"
     metin: "Kesit, kat planı ve inşaat filmi aynı modelden üretilir."
     sekil:

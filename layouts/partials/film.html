@@ -1,0 +1,12 @@
+{{- $sure := (index site.Data.medya_olcum "hazir-1080").sure }}
+{{- $poster := "" }}
+{{- with resources.Get "img/film/film.jpg" }}{{ $poster = (.Resize "1600x webp q82").RelPermalink }}{{ end }}
+<section id="film"><div class="film" id="film-sahne" data-film="{{ site.Params.medyaKoku }}uzun/hazir-1080.v1.mp4" data-kapak="{{ $poster }}">
+  <video data-oto muted loop playsinline preload="none" poster="{{ $poster }}" src="{{ site.Params.medyaKoku }}ana/dongu.v1.mp4" aria-hidden="true"></video>
+  <div class="kapak-yazi"><div class="ic">
+    <h2>{{ i18n "film.baslik" }}</h2>
+    <p>{{ i18n "film.metin" }}</p>
+    <button class="dugme" type="button" data-film-ac>{{ i18n "film.izle" (dict "sure" $sure) }}</button>
+    <small>{{ i18n "film.not" }}</small>
+  </div></div>
+</div></section>

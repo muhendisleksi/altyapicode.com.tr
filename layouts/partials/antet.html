@@ -12,7 +12,7 @@
 <footer class="antet"><div class="ic">
   <div class="antet-kutu">
     <div><small>{{ i18n "antet.proje" }}</small><span>{{ i18n "antet.projeDeger" }}</span></div>
-    <div><small>{{ i18n "antet.pafta" }}</small><span>{{ $ad }}{{ if $sira }} · {{ $sira }} / {{ $toplam }}{{ end }}</span></div>
+    <div><small>{{ i18n "antet.pafta" }}</small><span>{{ $ad }}{{ if $sira }} · {{ $sira }}&nbsp;/&nbsp;{{ $toplam }}{{ end }}</span></div>
     <div><small>{{ i18n "antet.olcek" }}</small><span>1 : 1</span></div>
     <div><small>{{ i18n "antet.tarih" }}</small><span>{{ now.Format "2006-01" }}</span></div>
     <div><small>{{ i18n "antet.iletisim" }}</small><a href="mailto:{{ site.Params.eposta }}">{{ site.Params.eposta }}</a></div>
@@ -21,7 +21,7 @@
     {{- range site.Menus.main }}
     <a href="{{ .URL }}">{{ .Name }}</a>
     {{- end }}
-    {{- range slice "/sss" "/hakkinda" "/iletisim" "/kvkk" }}
+    {{- range slice "/yenilikler" "/sss" "/hakkinda" "/iletisim" "/kvkk" }}
     {{- with site.GetPage . }}
     <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
     {{- end }}

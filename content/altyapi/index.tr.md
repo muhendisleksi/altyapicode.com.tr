@@ -47,6 +47,7 @@ bolumler:
       - { ad: "Röntgen görünümü", yazi: "Ağ, arazinin altında görünür" }
       - { ad: "Ağ ağ göster-gizle", yazi: "Her ağ ayrı açılıp kapanır" }
       - { ad: "Çakışma", yazi: "Ağlar arası kesişimler 3B'de işaretlenir ve bulgu listesine düşer" }
+      - { ad: "Gerçek gövde", yazi: "Çakışma, bacanın ve borunun gerçek gövdesinden bulunur", surum: "1.0.4" }
     sekil:
       dosya: "img/sekil/a04.png"
       alt: "Ağların kesiştiği yer, 3B görünüm; çakışma işaretli, üstüne gelince açıklaması çıkıyor"
@@ -61,6 +62,15 @@ bolumler:
       dosya: "img/sekil/g03.png"
       alt: "Yamaçta ortak hendek en kesiti: içmesuyu borusu sekideki kendi yuvasında, baca hendek tabanında; altında alan tablosu"
       not: "Yamaçta ortak hendek en kesiti · içmesuyu Ø250 kendi yuvasında, baca tabanda · km 0+000"
+  - baslik: "Sağ ve sol duvarı ayrı hendek"
+    surum: "1.0.4"
+    metin: "Hendeğin sağ ve sol duvarı ayrı yükseklik alır; derin hendekte araya sahanlık (palye) konur. Kazı hacmi ve en kesit paftası buna göre çıkar."
+    sekil:
+      dosya: "img/sekil/a06.jpg"
+      bekliyor: true
+      alt: "Hendek en kesiti: sol dik duvar sağdakinden yüksek; ölçüler ve alan tablosu"
+      not: "Sağ ve sol duvarı ayrı hendek"
+      surum: "1.0.4"
   - baslik: "Boy profili"
     metin: "Hattın boy profili arazi, boru ve bacalarla birlikte pafta olarak çizilir."
     maddeler:
@@ -86,6 +96,7 @@ ciktilar:
   - { ad: "Hendek en kesiti · baca detayı", bicim: "DXF" }
   - { ad: "Altyapı ağ tablosu", bicim: "XLSX" }
   - { ad: "Güzergâh ve yüzey verisi", bicim: "LandXML" }
+  - { ad: "Proje raporu", bicim: "XLSX", surum: "1.0.4" }
 yapmaz:
   - "Boru çapını ve debiyi hesaplamaz (hidrolik hesap yoktur)."
   - "Havza hesabı yoktur."

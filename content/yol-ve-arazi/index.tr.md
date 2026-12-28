@@ -36,6 +36,7 @@ bolumler:
       - { ad: "Veri", yazi: "Excel, CSV ve AGS4 dosyalarından" }
       - { ad: "Profilde kolonlar", yazi: "Tabaka, SPT ve yeraltı suyu kuyu kolonunda" }
       - { ad: "Tabaka yüzeyi", yazi: "Kuyular arasında tabaka yüzeyi kurulur" }
+      - { ad: "Kesitte tabakalar", yazi: "Tabakalar ve yeraltı suyu en kesitte", surum: "1.0.4" }
     sekil:
       dosya: "img/sekil/y02.png"
       alt: "Boy profilinde sekiz sondaj kolonu: tabaka taramaları, kuyular arası tabaka sınırları ve yeraltı suyu çizgisi"
@@ -66,6 +67,7 @@ bolumler:
       - { ad: "Boyuna profil", yazi: "Arazi profili üzerinde" }
       - { ad: "Kırmızı hat", yazi: "Düşey kurpla birlikte" }
       - { ad: "Dever bandı", yazi: "Profilin altında, kilometreye göre" }
+      - { ad: "Duvar profili", yazi: "Duvarın üst ve temel kotları", surum: "1.0.4" }
     sekil:
       dosya: "img/sekil/y08.png"
       alt: "Boyuna profil: arazi çizgisi ve kırmızı hat; altta kot, kilometre, yatay ve düşey geometri ile dever bantları"
@@ -84,12 +86,23 @@ bolumler:
     metin: "Güzergâh, kırmızı hat ve tip kesit birleşince 3B yol modeli, yani koridor oluşur."
     maddeler:
       - { ad: "3B model", yazi: "Şerit, kaldırım, şev ve duvar araziye oturur" }
-      - { ad: "Kavşak", yazi: "Eşdüzey ve dönel kavşak" }
       - { ad: "Koridor yüzeyi", yazi: "Koridordan yüzey ve çizgi çıkarılır" }
     sekil:
       dosya: "img/sekil/y10.png"
       alt: "Yol koridoru yakından: şeritler, bisiklet yolu, kaldırım, yarma duvarı ve şev"
       not: "Koridor yakından · duvarlı yarma kesimi"
+  - baslik: "Kavşak"
+    metin: "Eşdüzey ve dönel kavşak iki güzergahtan kurulur."
+    maddeler:
+      - { ad: "Eşdüzey", yazi: "T ve dört kollu" }
+      - { ad: "Dönel", yazi: "Orta ada ve kollarıyla" }
+      - { ad: "Refüjlü yol", yazi: "Refüj, ada ve bordürler kavşakta sürer", surum: "1.0.4" }
+      - { ad: "İki şerit", yazi: "İki şeritli dönel kavşak ve kol ağzı çizgileri", surum: "1.0.4" }
+    sekil:
+      dosya: "img/sekil/n05.jpg"
+      alt: "Bölünmüş yolda dört kollu kavşak: çim refüj, yuvarlak refüj ucu, kaldırım ve yol çizgileri"
+      not: "Refüjlü dört kollu kavşak"
+      surum: "1.0.4"
   - baslik: "Kübaj"
     metin: "Kazı ve dolgu hacmi yol modelinden hesaplanır."
     maddeler:

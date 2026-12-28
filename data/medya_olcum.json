@@ -88,5 +88,23 @@
     "sure": "1:25",
     "mb": 3.57,
     "kapakKb": 93
+  },
+  "hazir-1080": {
+    "saniye": 135.0,
+    "sure": "2:15",
+    "mb": 40.06,
+    "kapakKb": 127
+  },
+  "analiz-1080": {
+    "saniye": 275.25,
+    "sure": "4:35",
+    "mb": 76.29,
+    "kapakKb": 102
+  },
+  "kiyas-1080": {
+    "saniye": 168.54,
+    "sure": "2:48",
+    "mb": 42.97,
+    "kapakKb": 142
   }
 }

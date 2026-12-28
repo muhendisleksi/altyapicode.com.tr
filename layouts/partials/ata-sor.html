@@ -1,0 +1,44 @@
+{{- /* "Ata'ya sor" bölümü. Girdi: dict "sayfa" <Page> "kutular" <true|false> "baslik" <boş|metin> */ -}}
+{{- $dil := site.Language.Lang }}
+{{- $sorular := index site.Data.anasayfa.sorular $dil | default site.Data.anasayfa.sorular.tr }}
+{{- $kok := site.Params.medyaKoku }}
+{{- $ilk := index $sorular 0 }}
+{{- $posterler := dict }}
+{{- range $sorular }}
+  {{- $kod := .kod }}
+  {{- with resources.Get (printf "img/film/%s.jpg" $kod) }}{{ $posterler = merge $posterler (dict $kod .RelPermalink) }}{{ end }}
+{{- end }}
+<section class="blok" id="sor"><div class="ic">
+  <div class="blok-bas" data-ata-durak data-ata-ifade="merak">
+    {{- if .baslik }}
+    <h2>{{ .baslik }}</h2>
+    {{- else }}
+    <span class="ust-etiket">{{ i18n "sor.etiket" }}</span>
+    <h2>{{ i18n "sor.baslik" }}</h2>
+    <p>{{ i18n "sor.metin" }}</p>
+    {{- end }}
+  </div>
+  <div class="sor" id="sor-sahne">
+    <div id="sor-liste" role="group" aria-label="{{ i18n "sor.liste" }}">
+      {{- range $sorular }}
+      <button type="button" aria-pressed="false" data-video="{{ $kok }}sor/{{ .kod }}.v1.mp4" data-poster="{{ index $posterler .kod }}" data-c="{{ .cevap }}" data-a="{{ .aciklama }}">{{ .soru }}</button>
+      {{- end }}
+    </div>
+    <div class="sahne-kap">
+      <figure class="cerceve"><video muted playsinline preload="none" poster="{{ index $posterler $ilk.kod }}"></video></figure>
+      <div class="sor-cevap" aria-live="polite"><strong id="sor-cevap">{{ $ilk.cevap }}</strong><span id="sor-aciklama">{{ $ilk.aciklama }}</span></div>
+      <p class="sor-not">{{ i18n "sor.not" }}</p>
+    </div>
+  </div>
+  <noscript><ul class="guvence">
+    {{- range $sorular }}
+    <li>{{ .soru }} {{ .cevap }} {{ .aciklama }}</li>
+    {{- end }}
+  </ul></noscript>
+  {{- if .kutular }}
+  <div class="iki-surum">
+    <div>{{ partial "etiket.html" (dict "durum" "calisiyor") }}<h3>{{ i18n "sor.hesap.baslik" }}</h3><p>{{ i18n "sor.hesap.metin" }}</p></div>
+    <div>{{ partial "etiket.html" (dict "durum" "siradaki") }}<h3>{{ i18n "sor.panel.baslik" }}</h3><p>{{ i18n "sor.panel.metin" }}</p></div>
+  </div>
+  {{- end }}
+</div></section>

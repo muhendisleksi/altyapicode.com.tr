@@ -3,12 +3,50 @@
 # olcum: o dosyadaki anahtar · t: kısa demonun kaynak videodaki başlangıç saniyesi · bolumler[].t: saniye
 
 uzun:
+  - kod: "v-hazir"
+    olcum: "hazir-1080"
+    dosya: "uzun/hazir-1080.v1.mp4"
+    kapak: "img/kapak/v-hazir.jpg"
+    tr: { baslik: "Proje hazır mı?", yazi: "Gece gelen soru, sabaha yetişen cevap.", tur: "Canlandırma film; program içi panel sıradaki" }
+    en: { baslik: "Is the project ready?", yazi: "A question at night, the answer by morning.", tur: "Animated film; the in-program panel is in progress" }
+    bolumler:
+      - { t: 0, tr: "Boru", en: "The pipe" }
+      - { t: 10, tr: "Gece gelen soru", en: "The question at night" }
+      - { t: 22, tr: "Ankrajlar", en: "Anchors" }
+      - { t: 42, tr: "Art arda sorular", en: "Question after question" }
+      - { t: 78, tr: "Mekanik", en: "Mechanical part" }
+      - { t: 97, tr: "Revizyon", en: "The revision" }
+      - { t: 117, tr: "Sabah", en: "Morning" }
+  - kod: "v-analiz"
+    olcum: "analiz-1080"
+    dosya: "uzun/analiz-1080.v1.mp4"
+    kapak: "img/kapak/v-analiz.jpg"
+    tr: { baslik: "Proje analizi", yazi: "Bir konut projesi kazığından peyzajına modellenir, 22 uyuşmazlık bulunur.", tur: "Programın 3B görüntüsünden kurgu; program içi panel sıradaki" }
+    en: { baslik: "Project analysis", yazi: "A housing project is modelled from its piles to its landscape and 22 conflicts are found.", tur: "Edited from the program's 3D view; the in-program panel is in progress" }
+    bolumler:
+      - { t: 5, tr: "İstem", en: "The prompt" }
+      - { t: 13, tr: "İnşaat filmi", en: "Construction sequence" }
+      - { t: 94, tr: "Proje denetimi", en: "Checking the project" }
+      - { t: 271, tr: "Kapanış", en: "Closing" }
+  - kod: "v-kiyas"
+    olcum: "kiyas-1080"
+    dosya: "uzun/kiyas-1080.v1.mp4"
+    kapak: "img/kapak/v-kiyas.jpg"
+    tr: { baslik: "Aynı istem, iki yapay zekâ", yazi: "Opus 5.6 bir mahalle, Astra 6.3 bir sahil pavyonu kurdu.", tur: "Asistan kaydından canlandırma; program içi panel sıradaki" }
+    en: { baslik: "Same prompt, two AI models", yazi: "Opus 5.6 built a neighbourhood, Astra 6.3 a seaside pavilion.", tur: "Reconstructed from assistant logs; the in-program panel is in progress" }
+    bolumler:
+      - { t: 5, tr: "İstem", en: "The prompt" }
+      - { t: 10, tr: "Yan yana kuruluş", en: "Side by side" }
+      - { t: 70, tr: "Yakından bakış", en: "Close-up" }
+      - { t: 88, tr: "Opus 5.6 gezisi", en: "Opus 5.6 walkthrough" }
+      - { t: 123, tr: "Astra 6.3 gezisi", en: "Astra 6.3 walkthrough" }
+      - { t: 157, tr: "Süreler ve sayılar", en: "Times and numbers" }
   - kod: "v-erguvan"
     olcum: "erguvan-1080"
     dosya: "uzun/erguvan-1080.v1.mp4"
-    kapak: "img/kapak/ATACAD_Claude_Erguvan_kapak.jpg"
-    tr: { baslik: "İki kule, parselden IFC'ye", yazi: "Karkas, tesisat, peyzaj, denetim ve inşaat filmi." }
-    en: { baslik: "Two towers, from parcel to IFC", yazi: "Structural frame, services, landscape, compliance check and construction sequence animation." }
+    kapak: "img/kapak/v-erguvan.jpg"
+    tr: { baslik: "İki kule, parselden IFC'ye", yazi: "Karkas, tesisat, peyzaj, denetim ve inşaat filmi.", tur: "Ekran kaydı" }
+    en: { baslik: "Two towers, from parcel to IFC", yazi: "Structural frame, services, landscape, compliance check and construction sequence animation.", tur: "Screen recording" }
     bolumler:
       - { t: 8,   tr: "Parsel ve karkas", en: "Parcel and frame" }
       - { t: 52,  tr: "Podyum", en: "Podium" }
@@ -26,9 +64,9 @@ uzun:
   - kod: "v-sogutlu"
     olcum: "sogutlu-1080"
     dosya: "uzun/sogutlu-1080.v1.mp4"
-    kapak: "img/kapak/ATACAD_Claude_Sogutlu_v3_kapak.jpg"
-    tr: { baslik: "Araziden 3B modele", yazi: "Arazi, yol, atıksu hattı, yapılar ve peyzaj tek sohbette." }
-    en: { baslik: "From terrain to 3D model", yazi: "Terrain, road, waste water line, buildings and landscape in a single chat." }
+    kapak: "img/kapak/v-sogutlu.jpg"
+    tr: { baslik: "Araziden 3B modele", yazi: "Arazi, yol, atıksu hattı, yapılar ve peyzaj tek sohbette.", tur: "Ekran kaydı" }
+    en: { baslik: "From terrain to 3D model", yazi: "Terrain, road, waste water line, buildings and landscape in a single chat.", tur: "Screen recording" }
     bolumler:
       - { t: 8,   tr: "Arazi", en: "Terrain" }
       - { t: 36,  tr: "Yol", en: "Road" }
@@ -39,10 +77,10 @@ uzun:
   - kod: "v-kurallar"
     olcum: "kurallar-1080"
     dosya: "uzun/kurallar-1080.v1.mp4"
-    kapak: "img/kapak/ATACAD_Kurallar_v4_kapak.jpg"
+    kapak: "img/kapak/v-kurallar.jpg"
     altyazi: "altyazi/kurallar.en.vtt"
-    tr: { baslik: "Yol tasarımı: tip kesit kurallarından metraja", yazi: "Güzergâh, tip kesit kuralları, dever, duvarlar, en kesit paftası ve metraj." }
-    en: { baslik: "Road design: from typical section rules to quantities", yazi: "Alignment, typical section rules, superelevation, walls, cross-section sheet and quantity take-off." }
+    tr: { baslik: "Yol tasarımı: tip kesit kurallarından metraja", yazi: "Güzergâh, tip kesit kuralları, dever, duvarlar, en kesit paftası ve metraj.", tur: "Ekran kaydı" }
+    en: { baslik: "Road design: from typical section rules to quantities", yazi: "Alignment, typical section rules, superelevation, walls, cross-section sheet and quantity take-off.", tur: "Screen recording" }
     bolumler:
       - { t: 8,   tr: "Güzergâh ve profil", en: "Alignment and profile" }
       - { t: 119, tr: "Tip kesit", en: "Typical section" }

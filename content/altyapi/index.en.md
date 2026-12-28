@@ -48,6 +48,7 @@ bolumler:
       - { ad: "X-ray view", yazi: "The network is visible below the terrain" }
       - { ad: "Show or hide network by network", yazi: "Each network is switched on and off separately" }
       - { ad: "Clashes", yazi: "Crossings between networks are marked in 3D and added to the findings list" }
+      - { ad: "Real bodies", yazi: "Clashes are found from the actual bodies of manholes and pipes", surum: "1.0.4" }
     sekil:
       dosya: "img/sekil/a04.png"
       alt: "Where two networks cross, 3D view; the clash is marked and its explanation appears on hover"
@@ -62,6 +63,15 @@ bolumler:
       dosya: "img/sekil/g03.png"
       alt: "Shared trench cross-section on a slope: the water pipe in its own bench, the manhole at the trench bottom; area table below"
       not: "Shared trench cross-section on a slope · Ø250 water pipe in its own bench, manhole at the bottom · km 0+000"
+  - baslik: "Trench with separate walls"
+    surum: "1.0.4"
+    metin: "The left and right walls of the trench take their own heights; in a deep trench benches are added. The excavation volume and the cross-section sheet follow."
+    sekil:
+      dosya: "img/sekil/a06.jpg"
+      bekliyor: true
+      alt: "Trench cross-section: the left wall is higher than the right; dimensions and area table"
+      not: "Trench with separate left and right walls"
+      surum: "1.0.4"
   - baslik: "Longitudinal profile"
     metin: "The pipeline's longitudinal profile is drawn as a sheet together with the terrain, pipe and manholes."
     maddeler:
@@ -87,6 +97,7 @@ ciktilar:
   - { ad: "Trench cross-section · manhole detail", bicim: "DXF" }
   - { ad: "Utility network table", bicim: "XLSX" }
   - { ad: "Alignment and surface data", bicim: "LandXML" }
+  - { ad: "Project report", bicim: "XLSX", surum: "1.0.4" }
 yapmaz:
   - "It does not calculate pipe diameter or flow (there is no hydraulic calculation)."
   - "There is no catchment calculation."

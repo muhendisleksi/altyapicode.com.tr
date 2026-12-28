@@ -12,6 +12,8 @@ gruplar:
         - { ad: "Türkçe karakterli eski çizimler", durum: calisiyor, not: "" }
         - { ad: "Ölçülendirme, yazı ve tablo", durum: calisiyor, not: "" }
         - { ad: "Blok ve dış referans", durum: calisiyor, not: "" }
+        - { ad: "Ortak en kesit", surum: "1.0.4", not: "" }
+        - { ad: "Seçim toplamı", surum: "1.0.4", not: "" }
     - ad: "Arazi"
       satirlar:
         - { ad: "Nokta ve TIN yüzey", durum: calisiyor, not: "" }
@@ -23,6 +25,7 @@ gruplar:
         - { ad: "Uydu ve kurum altlığı", durum: calisiyor, not: "Kurum WMS altlığı dahil" }
         - { ad: "Projeksiyon dilimi önerisi", durum: calisiyor, not: "İl sınırından" }
         - { ad: "DWG ve DXF altlık", durum: calisiyor, not: "Okunur; DWG'ye yazılmaz" }
+        - { ad: "Bitmiş zemin yüzeyi", surum: "1.0.4", not: "" }
     - ad: "Güzergâh ve profil"
       satirlar:
         - { ad: "Kurp ve klotoid", durum: calisiyor, not: "" }
@@ -31,7 +34,7 @@ gruplar:
         - { ad: "Düşey kurp", durum: calisiyor, not: "KGM El Kitabı tablolarından" }
         - { ad: "Boyuna profil ve kırmızı hat", durum: calisiyor, not: "Pafta DXF olarak verilir" }
         - { ad: "Profilde dever bandı", durum: calisiyor, not: "" }
-        - { ad: "Duvar boy profili", durum: siradaki, not: "" }
+        - { ad: "Duvar boy profili", surum: "1.0.4", not: "" }
     - ad: "Koridor ve kavşak"
       satirlar:
         - { ad: "KGM tip kesit kütüphanesi", durum: calisiyor, not: "" }
@@ -41,6 +44,9 @@ gruplar:
         - { ad: "Koridor", durum: calisiyor, not: "Güzergâh, kırmızı hat ve tip kesitten 3B yol modeli" }
         - { ad: "Eşdüzey kavşak", durum: calisiyor, not: "" }
         - { ad: "Dönel kavşak", durum: calisiyor, not: "" }
+        - { ad: "Refüjlü kavşak", surum: "1.0.4", not: "" }
+        - { ad: "İki şeritli dönel kavşak", surum: "1.0.4", not: "" }
+        - { ad: "Çizgiden ada", surum: "1.0.4", not: "" }
     - ad: "Kübaj"
       satirlar:
         - { ad: "Kazı ve dolgu hacmi", durum: calisiyor, not: "" }
@@ -68,6 +74,9 @@ gruplar:
         - { ad: "Ortak hendekte her boru kendi kurum tablosuyla", durum: siradaki, not: "" }
         - { ad: "Büyük ağda 3B hız", durum: siradaki, not: "" }
         - { ad: "Altyapı kural istisnaları ve Excel bulgu sayfası", durum: siradaki, not: "" }
+        - { ad: "Gerçek gövdeli çakışma", surum: "1.0.4", not: "" }
+        - { ad: "Palyeli hendek", surum: "1.0.4", not: "" }
+        - { ad: "Excel proje raporu", surum: "1.0.4", not: "" }
     - ad: "3B model"
       satirlar:
         - { ad: "Yapı elemanları", durum: calisiyor, not: "Kat, duvar, döşeme, kolon, kiriş, merdiven, çatı" }
@@ -82,7 +91,17 @@ gruplar:
         - { ad: "Kesit ve kat planı", durum: calisiyor, not: "" }
         - { ad: "İnşaat filmi", durum: calisiyor, not: "" }
         - { ad: "Dışa aktarma", durum: calisiyor, not: "IFC 4.3 · glTF" }
-        - { ad: "Mimari aks ve cephe elemanları", durum: siradaki, not: "" }
+        - { ad: "Mimari aks ve cephe elemanları", surum: "1.0.4", not: "" }
+        - { ad: "Render görünümü", surum: "1.0.4", not: "" }
+        - { ad: "Ağaç, çalı ve çim", surum: "1.0.4", not: "" }
+        - { ad: "3B'de ölçü verme", surum: "1.0.4", not: "" }
+        - { ad: "Sahnede platform ve kazı", surum: "1.0.4", not: "" }
+        - { ad: "Hattan istinat duvarı", surum: "1.0.4", not: "" }
+        - { ad: "Kesitte zemin", surum: "1.0.4", not: "" }
+    - ad: "Proje analizi"
+      satirlar:
+        - { ad: "Yapılar arası çakışma", surum: "1.0.4", not: "" }
+        - { ad: "Revizyon farkı", surum: "1.0.4", not: "" }
     - ad: "Yönetmelik denetimi"
       satirlar:
         - { ad: "Kurallar veri dosyasında", durum: calisiyor, not: "" }
@@ -100,6 +119,7 @@ gruplar:
         - { ad: "Tek adımda geri alma", durum: calisiyor, not: "" }
         - { ad: "Onay eşiğini siz belirlersiniz", durum: calisiyor, not: "" }
         - { ad: "Ek ücret yok", durum: calisiyor, not: "Kendi üyeliğinizi kullanırsınız" }
+        - { ad: "Program içinde sohbet paneli", durum: siradaki, not: "" }
     - ad: "Veri alışverişi"
       satirlar:
         - { ad: "DWG ve DXF okuma", durum: calisiyor, not: "DWG'ye yazılmaz" }
@@ -119,6 +139,8 @@ gruplar:
         - { ad: "Old drawings with Turkish characters", durum: calisiyor, not: "" }
         - { ad: "Dimensions, text and tables", durum: calisiyor, not: "" }
         - { ad: "Blocks and external references", durum: calisiyor, not: "" }
+        - { ad: "Combined cross-section", surum: "1.0.4", not: "" }
+        - { ad: "Selection totals", surum: "1.0.4", not: "" }
     - ad: "Terrain"
       satirlar:
         - { ad: "Points and TIN surface", durum: calisiyor, not: "" }
@@ -130,6 +152,7 @@ gruplar:
         - { ad: "Satellite imagery and institutional background maps", durum: calisiyor, not: "Including institutional WMS background maps" }
         - { ad: "Projection zone suggestion", durum: calisiyor, not: "From the province boundary" }
         - { ad: "DWG and DXF underlay", durum: calisiyor, not: "Read only; DWG is not written" }
+        - { ad: "Finished ground surface", surum: "1.0.4", not: "" }
     - ad: "Alignment and profile"
       satirlar:
         - { ad: "Curve and spiral (clothoid)", durum: calisiyor, not: "" }
@@ -138,7 +161,7 @@ gruplar:
         - { ad: "Vertical curve", durum: calisiyor, not: "From the KGM handbook tables" }
         - { ad: "Longitudinal profile and design profile", durum: calisiyor, not: "The sheet is delivered as DXF" }
         - { ad: "Superelevation band on the profile", durum: calisiyor, not: "" }
-        - { ad: "Wall longitudinal profile", durum: siradaki, not: "" }
+        - { ad: "Wall longitudinal profile", surum: "1.0.4", not: "" }
     - ad: "Corridor and intersection"
       satirlar:
         - { ad: "KGM typical section library", durum: calisiyor, not: "" }
@@ -148,6 +171,9 @@ gruplar:
         - { ad: "Corridor", durum: calisiyor, not: "3D road model from the alignment, design profile and typical section" }
         - { ad: "At-grade intersection", durum: calisiyor, not: "" }
         - { ad: "Roundabout", durum: calisiyor, not: "" }
+        - { ad: "Intersections with medians", surum: "1.0.4", not: "" }
+        - { ad: "Two-lane roundabout", surum: "1.0.4", not: "" }
+        - { ad: "Island from a line", surum: "1.0.4", not: "" }
     - ad: "Earthwork volumes"
       satirlar:
         - { ad: "Cut and fill volume", durum: calisiyor, not: "" }
@@ -175,6 +201,9 @@ gruplar:
         - { ad: "Each pipe with its own institution table in a shared trench", durum: siradaki, not: "" }
         - { ad: "3D speed on large networks", durum: siradaki, not: "" }
         - { ad: "Utility rule exceptions and an Excel findings sheet", durum: siradaki, not: "" }
+        - { ad: "Clashes from real bodies", surum: "1.0.4", not: "" }
+        - { ad: "Benched trench", surum: "1.0.4", not: "" }
+        - { ad: "Excel project report", surum: "1.0.4", not: "" }
     - ad: "3D model"
       satirlar:
         - { ad: "Building elements", durum: calisiyor, not: "Storey, wall, slab, column, beam, stair, roof" }
@@ -189,7 +218,17 @@ gruplar:
         - { ad: "Section and floor plan", durum: calisiyor, not: "" }
         - { ad: "Construction sequence animation", durum: calisiyor, not: "" }
         - { ad: "Export", durum: calisiyor, not: "IFC 4.3 · glTF" }
-        - { ad: "Architectural grid and facade elements", durum: siradaki, not: "" }
+        - { ad: "Architectural grid and facade elements", surum: "1.0.4", not: "" }
+        - { ad: "Render view", surum: "1.0.4", not: "" }
+        - { ad: "Trees, shrubs and grass", surum: "1.0.4", not: "" }
+        - { ad: "Dimensions in 3D", surum: "1.0.4", not: "" }
+        - { ad: "Platform and excavation in the scene", surum: "1.0.4", not: "" }
+        - { ad: "Retaining wall from a line", surum: "1.0.4", not: "" }
+        - { ad: "Ground in section", surum: "1.0.4", not: "" }
+    - ad: "Project analysis"
+      satirlar:
+        - { ad: "Clashes between structures", surum: "1.0.4", not: "" }
+        - { ad: "Revision difference", surum: "1.0.4", not: "" }
     - ad: "Compliance check"
       satirlar:
         - { ad: "Rules in a data file", durum: calisiyor, not: "" }
@@ -207,6 +246,7 @@ gruplar:
         - { ad: "One-step undo", durum: calisiyor, not: "" }
         - { ad: "You set the approval threshold", durum: calisiyor, not: "" }
         - { ad: "No extra charge", durum: calisiyor, not: "You use your own subscription" }
+        - { ad: "Chat panel inside the program", durum: siradaki, not: "" }
     - ad: "Data exchange"
       satirlar:
         - { ad: "Reading DWG and DXF", durum: calisiyor, not: "DWG is not written" }

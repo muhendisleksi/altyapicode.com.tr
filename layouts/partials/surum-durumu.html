@@ -1,0 +1,7 @@
+{{- /* Girdi: sürüm metni ("1.0.4"). Dönüş: "calisiyor" (params.surum o sürüme ulaştı) ya da "siradaki". */ -}}
+{{- $sayi := dict }}
+{{- range $ad, $s := dict "var" site.Params.surum "istenen" . }}
+  {{- $p := split $s "." }}
+  {{- $sayi = merge $sayi (dict $ad (add (mul (int (index $p 0)) 1000000) (mul (int (index $p 1)) 1000) (int (index $p 2)))) }}
+{{- end }}
+{{- return (cond (ge $sayi.var $sayi.istenen) "calisiyor" "siradaki") -}}

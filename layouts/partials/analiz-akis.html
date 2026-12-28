@@ -1,0 +1,9 @@
+{{- $dil := site.Language.Lang }}
+<ol class="akis" data-ata-kenar="0.68 1">
+  {{- range index site.Data.anasayfa.akis $dil | default site.Data.anasayfa.akis.tr }}
+  <li><strong>{{ .ad }}</strong><span>{{ .yazi }}</span></li>
+  {{- end }}
+</ol>
+{{- if eq (partial "surum-durumu.html" "1.0.4") "siradaki" }}
+<p class="soluk">{{ i18n "analiz.bekleyen" (dict "surum" site.Params.surum) }}</p>
+{{- end }}

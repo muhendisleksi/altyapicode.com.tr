@@ -1,8 +1,8 @@
 {{- /* Video kartı. Girdi: dict "v" <kayıt: kapak, sure, baslik, yazi> "adres" "<bağlantı ya da boş>"
-       "kunye" "<alan · süre, isteğe bağlı>" "alan" "<süzgeç anahtarı, isteğe bağlı>"
+       "kunye" "<alan · süre, isteğe bağlı>" "alan" "<süzgeç anahtarı, isteğe bağlı>" "filmAc" <true = bağlantı filmi yerinde açar>
        Hedef sayfa henüz yoksa kart bağlantısız durur. */ -}}
 {{- $v := .v }}
-{{ if .adres }}<a class="video" href="{{ .adres }}"{{ with .alan }} data-alan="{{ . }}"{{ end }}>{{ else }}<div class="video">{{ end }}
+{{ if .adres }}<a class="video" href="{{ .adres }}"{{ with .alan }} data-alan="{{ . }}"{{ end }}{{ if .filmAc }} data-film-ac{{ end }}>{{ else }}<div class="video">{{ end }}
   <div class="kapak">
     {{- with resources.Get $v.kapak }}
     {{- $k := .Resize "800x webp q80" }}
@@ -12,5 +12,6 @@
   </div>
   <h3>{{ $v.baslik }}</h3>
   {{- with $v.yazi }}<p>{{ . }}</p>{{ end }}
+  {{- with $v.tur }}<span class="tur">{{ . }}</span>{{ end }}
   {{- with .kunye }}<span class="kunye-satir">{{ . }}</span>{{ end }}
 {{ if .adres }}</a>{{ else }}</div>{{ end }}

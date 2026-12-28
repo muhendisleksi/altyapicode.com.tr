@@ -255,9 +255,16 @@ function Sahne(kap){
         ctx.fillStyle='rgba(242,239,234,.12)';ctx.fillRect(bx,cy0-cm,cg,cm*2);
         ctx.fillStyle='#F08A3C';ctx.fillRect(bx,cy0-yb,cg,yb);ctx.fillStyle='#3CC6A4';ctx.fillRect(bx,cy0,cg,db)});
       if(yeni&&a[2]<1){var yk0=yeni[0];ctx.globalAlpha=1;
+        if(dar===0){
         yazi('0+'+('00'+yk0.x*10).slice(-3),cx0,cy0+cm+17,'#F2EFEA');
         yazi(M.y+ond(yk0.yarma,1)+' m²',cx0+42,cy0+cm+17,'#F08A3C');
         yazi(M.d+ond(yk0.dolgu,1)+' m²',cx0+112,cy0+cm+17,'#3CC6A4')}
+        else{ // dar sahnede yazı büyür, sabit aralık yetmez: aralık ölçülür, dolgu alt satıra iner
+          var km='0+'+('00'+yk0.x*10).slice(-3),yy=cy0+cm+17;
+          ctx.font='500 '+yaziPx+'px "IBM Plex Mono",Consolas,monospace';var xk=cx0+ctx.measureText(km).width+10;
+          yazi(km,cx0,yy,'#F2EFEA');
+          yazi(M.y+ond(yk0.yarma,1)+' m²',xk,yy,'#F08A3C');
+          yazi(M.d+ond(yk0.dolgu,1)+' m²',xk,yy+yaziPx+4,'#3CC6A4')}}
       ctx.globalAlpha=1;
     }
 

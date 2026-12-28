@@ -20,7 +20,7 @@
           <thead><tr><th>{{ i18n "yetenek.ad" }}</th><th>{{ i18n "yetenek.not" }}</th><th>{{ i18n "yetenek.durum" }}</th></tr></thead>
           <tbody>
             {{- range .satirlar }}
-            <tr><td>{{ .ad }}</td><td class="not">{{ .not }}</td><td class="durum-hucre"><span class="durum {{ .durum }}">{{ i18n (printf "durum.%s" .durum) }}</span></td></tr>
+            <tr><td>{{ .ad }}</td><td class="not">{{ .not }}</td><td class="durum-hucre">{{ partial "etiket.html" (dict "durum" .durum "surum" .surum) }}</td></tr>
             {{- end }}
           </tbody>
         </table></div>

@@ -1,0 +1,17 @@
+<section class="blok" id="gorsel"><div class="ic">
+  <div class="blok-bas" data-ata-durak data-ata-ifade="gulus">
+    <span class="ust-etiket">{{ i18n "kiyas.etiket" }}</span>
+    <h2>{{ i18n "kiyas.baslik" }}</h2>
+    <p>{{ i18n "kiyas.metin" }}</p>
+  </div>
+  <div id="kiyas">
+    {{- range slice (dict "d" "model" "alt" "kiyas.solAlt") (dict "d" "foto" "alt" "kiyas.sagAlt") }}
+    {{- $alt := i18n .alt }}
+    {{- with resources.Get (printf "img/film/%s.jpg" .d) }}
+    {{- $k := .Resize (printf "%dx webp q82" .Width) }}
+    <img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+    {{- end }}
+    {{- end }}
+    <input type="range" min="0" max="100" value="50" step="0.5" aria-label="{{ i18n "kiyas.surgu" }}"><i aria-hidden="true">↔</i><span>{{ i18n "kiyas.sol" }}</span><span>{{ i18n "kiyas.sag" }}</span>
+  </div>
+</div></section>

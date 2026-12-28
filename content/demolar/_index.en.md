@@ -1,7 +1,8 @@
 ---
 title: "Demos"
 url: "/en/demos/"
-description: "Three long videos and twelve short demos of ATA CAD. All of them are the program's own screen recordings."
+description: "Six long videos and twelve short demos. Which are animated and which are screen recordings is written under each one."
 ustEtiket: "Videos"
-ozet: "Three long videos and twelve short demos. All of them are edited from the program's own screen recordings."
+ozet: "Six long videos and twelve short demos. Which are animated and which are screen recordings is written under each one."
+betikler: ["ana"]
 ---

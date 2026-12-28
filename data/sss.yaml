@@ -60,10 +60,10 @@
 - anahtar: yz
   tr:
     soru: "Yapay zekâ için ayrıca ödeme var mı?"
-    cevap: "Hayır. ATA CAD yapay zekâ için ek ücret almaz; kendi Claude üyeliğinizi kullanırsınız."
+    cevap: "Hayır. ATA CAD, Claude hesabınızla kurulan bağlantı için ek ücret almaz; kendi üyeliğinizi kullanırsınız."
   en:
     soru: "Is there a separate charge for AI?"
-    cevap: "No. ATA CAD charges nothing extra for AI; you use your own Claude subscription."
+    cevap: "No. ATA CAD charges nothing extra for the connection with your Claude account; you use your own subscription."
 
 - anahtar: veri
   tr:

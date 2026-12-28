@@ -31,12 +31,8 @@ other = "one program."
 other = "ATA CAD draws the road, the utility network and the 3D model in one file. Earthwork volumes, sheets and quantities come from that model. No other CAD licence required."
 [giris.dene]
 other = "Try free for 30 days"
-[giris.videolar]
-other = "Watch the videos"
 [giris.sozDene]
 other = "No card details asked"
-[giris.sozVideolar]
-other = "Nothing to install"
 [giris.surum]
 other = "Version"
 [giris.isletim]
@@ -77,10 +73,6 @@ other = "Output:"
 # AI
 [ajan.etiket]
 other = "With AI"
-[ajan.baslik]
-other = "Say it, and it gets drawn."
-[ajan.metin]
-other = "ATA CAD connects to your own Claude account. You write the request in Turkish and the program runs the commands on your screen."
 [ajan.istem]
 other = "Prompt"
 [ajan.istemYer]
@@ -91,8 +83,6 @@ other = "\"Build a three-storey villa on the sloping parcel: the basement opens 
 other = "Villa built · landscape draped on the terrain · rooms furnished"
 [ajan.sekilAlt]
 other = "Three-storey villa on a slope: cantilevered terrace, glazed facade, pool and garden; 3D view"
-[ajan.sekilNot]
-other = "Zeytinli Ev · villa built by the AI through the program bridge"
 [ajan.sayfa]
 other = "AI page"
 
@@ -100,21 +90,19 @@ other = "AI page"
 [videolar.etiket]
 other = "Videos"
 [videolar.baslik]
-other = "From the program's own screen."
+other = "From film to screen recording."
 [videolar.metin]
-other = "All three videos are edited from real screen recordings."
+other = "Which is animated and which is a screen recording is written under each video."
 [videolar.kisa]
-other = "12 short demos"
+other = "{{ .sayi }} short demos"
 
 # outputs
-[teslim.etiket]
-other = "Outputs"
 [teslim.baslik]
 other = "Your data stays with you."
 [teslim.metin]
-other = "Every output is in an open format and opens in other programs."
+other = "Outputs in open formats:"
 [teslim.dwg]
-other = "DWG and DXF files are read; DWG is not written. Drawings are delivered as DXF."
+other = "DWG and DXF are read; DWG is not written."
 [teslim.sutun1]
 other = "Deliverable"
 [teslim.sutun2]
@@ -142,7 +130,7 @@ other = "Company or organisation"
 [form.alan]
 other = "Workspace"
 [form.secenek.altyapi]
-other = "Sewer, stormwater, water supply"
+other = "Utility networks"
 [form.secenek.yol]
 other = "Road"
 [form.secenek.bina-peyzaj]
@@ -222,10 +210,12 @@ other = "the privacy notice (KVKK)"
 other = "Long videos"
 [demolar.bolumler]
 other = "Chapters"
+[demolar.sahne]
+other = "Question scenes"
 [demolar.kisa]
 other = "Short demos"
 [demolar.kisaMetin]
-other = "Each one shows a single task and is cut from the long videos. Its page states separately what the program did and what the engineer decided."
+other = "Each one shows a single task and is cut from the long screen recordings. Its page states separately what the program did and what the engineer decided."
 [demolar.suzgec]
 other = "Filter by workspace"
 [demoalan.altyapi]
@@ -256,3 +246,127 @@ other = "Next"
 other = "This sheet could not be found."
 [yok.metin]
 other = "The page you are looking for may have been removed or moved."
+
+# home page: new sections
+[giris.cip]
+other = "New film"
+[giris.cipMetin]
+other = "Is the project ready? · {{ .sure }}"
+[giris.film]
+other = "Watch the film"
+[giris.sozFilm]
+other = "Runs {{ .sure }}"
+[film.baslik]
+other = "Is the project ready?"
+[film.metin]
+other = "23:47. Digging starts in the morning and this question arrives. Ata goes through the project from the ground up."
+[film.izle]
+other = "Watch the film · {{ .sure }}"
+[film.not]
+other = "Animated film. The findings are from real projects. The chat panel in the film is not in the downloadable version yet."
+[sor.etiket]
+other = "Ask Ata"
+[sor.baslik]
+other = "Ask, and see where it is."
+[sor.metin]
+other = "Pick a question and watch the answer from the film."
+[sor.liste]
+other = "Questions"
+[sor.not]
+other = "The scenes are from the animated film, the findings from real projects. What works today is listed on the Capabilities page."
+[sor.hesap.baslik]
+other = "From your Claude account"
+[sor.hesap.metin]
+other = "ATA CAD connects to your own Claude account. You write the request to Claude in Turkish and the work is done in the program, in front of your eyes."
+[sor.panel.baslik]
+other = "From inside the program"
+[sor.panel.metin]
+other = "Ata moves into a panel beside the drawing. You type the question there and can attach PDF, Excel and image files."
+[analiz.etiket]
+other = "Project analysis"
+[analiz.baslik]
+other = "Find the error on screen, not on site."
+[analiz.metin]
+other = "Architecture, structure, utilities and landscape are drawn on separate sheets and meet in the same place on site. ATA CAD brings them into one model and shows where they touch."
+[analiz.bekleyen]
+other = "Version {{ .surum }}, available today, finds clashes between utility networks. Scanning piles, foundations, walls and pipes together is in progress."
+[analiz.sayi]
+other = "conflicts in one real housing project. Six of them:"
+[analiz.onceki]
+other = "Previous findings"
+[analiz.sonraki]
+other = "Next findings"
+[analiz.serit]
+other = "Findings"
+[analiz.listeBaslik]
+other = "What it scans, what it compares"
+[analiz.sekilAlt]
+other = "Clashes tab: findings grouped as overlapping, crossing and close, each with its measure and description"
+[analiz.sekilNot]
+other = "Clashes tab · sample file"
+[analiz.sayfa]
+other = "Project analysis page"
+[model.baslik]
+other = "Say it, and it gets drawn. Then turn it."
+[model.metin]
+other = "The AI built this villa inside the program. This is not a video but the model itself, exported from the program: turn it, open its floors."
+[model.ad]
+other = "Zeytinli Ev, a 3D model you can rotate. Use the arrow keys to turn it."
+[model.ipucu]
+other = "Drag to rotate"
+[model.durum]
+other = "332 objects · 62,346 triangles · glTF output of ATA CAD"
+[model.hata]
+other = "The 3D model could not be opened in this browser; a still image is shown."
+[model.kat]
+other = "Floor selection"
+[model.butun]
+other = "Whole"
+[model.ust]
+other = "Upper floor"
+[model.zemin]
+other = "Ground floor"
+[model.bodrum]
+other = "Basement"
+[model.yakinlas]
+other = "Zoom in"
+[model.uzaklas]
+other = "Zoom out"
+[kiyas.etiket]
+other = "Visualisation"
+[kiyas.baslik]
+other = "From model to image."
+[kiyas.metin]
+other = "On the left, the program's 3D model. On the right, the same view visualised with an AI tool outside the program. Drag the line."
+[kiyas.surgu]
+other = "Line between model and image"
+[kiyas.sol]
+other = "ATA CAD model"
+[kiyas.sag]
+other = "AI image"
+[kiyas.solAlt]
+other = "Two towers, the program's 3D model"
+[kiyas.sagAlt]
+other = "The same view, visualised with AI"
+[yenilik.etiket]
+other = "What's new"
+[yenilik.baslik]
+other = "Since November."
+[yenilik.metin]
+other = "Six of the additions to the program."
+[yenilik.bekleyen]
+other = "They are not in the downloadable version {{ .surum }} yet."
+[yenilik.hepsi]
+other = "Everything new"
+[yenilikalan.3b]
+other = "3D model"
+[yenilikalan.yol]
+other = "Road and terrain"
+[yenilikalan.altyapi]
+other = "Infrastructure"
+[yenilikalan.kesit]
+other = "Sections"
+[yenilikalan.analiz]
+other = "Project analysis"
+[yenilikalan.cekirdek]
+other = "Drawing"

@@ -1,0 +1,11 @@
+{{- /* Girdi: data/yenilikler.yaml kaydı */ -}}
+{{- $m := index . site.Language.Lang | default .tr }}
+<article>
+  {{- with .sekil }}{{ with resources.Get . }}
+  {{- $k := .Fill "960x540 Center webp q82" }}
+  <img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="" loading="lazy" decoding="async">
+  {{- end }}{{ end }}
+  <h3>{{ $m.baslik }}</h3>
+  <p>{{ $m.yazi }}</p>
+  {{ partial "etiket.html" (dict "surum" .surum) }}
+</article>

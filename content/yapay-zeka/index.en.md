@@ -5,29 +5,17 @@ url: "/en/ai/"
 description: "ATA CAD connects to your own Claude account. You write the request in Turkish and the program runs the commands on your screen."
 ustEtiket: "With AI"
 ozet: "You write the request in Turkish. ATA CAD connects to your own Claude account and runs the program commands on your screen."
+parcalar: ["model", "ata-sor"]
+betikler: ["ana", "model"]
 bolumler:
   - baslik: "How it works"
-    metin: "AI is not built into the program. ATA CAD connects to your own Claude account. You write the request; the commands run on your screen, in front of your eyes."
-  - baslik: "Example prompt"
-    istem:
-      yer: "Zeytinli Ev · one chat · translated from Turkish"
-      metin: "\"Build a three-storey villa on the sloping parcel: the basement opens onto the pool terrace, the ground floor cantilevers to the south on V columns, the upper floor has a gable roof. Add the garage, the entrance court, the pool and the garden paths; furnish the rooms.\""
-      sonuc: "Villa built · landscape draped on the terrain · rooms furnished"
-  - baslik: "Three numbers"
-    olculer:
-      - { sayi: "12", yazi: "prompts for two towers and landscape" }
-      - { sayi: "1 h 30 min", yazi: "from the parcel to IFC" }
-      - { sayi: "7", yazi: "prompts for road, network, building" }
-    sekil:
-      dosya: "img/sekil/z01.png"
-      alt: "Three-storey villa on a slope: cantilevered terrace, glazed facade, pool and garden; 3D view"
-      not: "Zeytinli Ev · villa built by the AI through the program bridge"
+    metin: "In the current version you write the request from your own Claude account; ATA CAD connects to it and the commands run on your screen, in front of your eyes. A chat panel inside the program is in progress."
   - baslik: "Assurance"
     guvence:
       - "Every action is visible on screen and can be undone in one step."
       - "You set the approval threshold."
       - "The actions taken are listed in plain language."
-      - "ATA CAD charges nothing extra for AI; you use your own subscription."
+      - "ATA CAD charges nothing extra for this connection; you use your own subscription."
   - baslik: "What you can ask for"
     maddeler:
       - { ad: "Terrain", yazi: "You can have the terrain surface built from a points file." }
@@ -44,7 +32,7 @@ bolumler:
       - "Connect ATA CAD to your Claude account."
       - "Write your request in Turkish."
 yapmaz:
-  - "There is no AI built into the program; you need your own Claude subscription for the connection."
+  - "There is no chat panel inside the program in the current version; the connection needs your own Claude subscription."
   - "The engineer checks everything the AI does."
 sorular: ["yz", "veri"]
 ---

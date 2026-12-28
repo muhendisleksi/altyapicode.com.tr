@@ -37,122 +37,122 @@ alanlar:
       sayfa: "/altyapi"
       baslik: "Altyapı"
       ozet: "Kanalizasyon, yağmursuyu ve içmesuyu ağları; bacadan hendek metrajına."
-      satirlar:
-        - { ad: "Ağ", yazi: "Baca ve boru, kotlar kurum kuralından, birden çok ağ aynı çizimde; hata tek tıkla düzeltilir" }
-        - { ad: "Hazır veriden", yazi: "Eski çizimin çizgi ve yazılarından, saha alımından (GSI, CSV, Excel) ya da LandXML'den ağ kurulur" }
-        - { ad: "3B", yazi: "Baca ve boru gövdeleri arazinin altında; röntgen görünümü, ağ ağ göster-gizle" }
-        - { ad: "Çakışma", yazi: "Ağlar arası kesişimler 3B'de işaretlenir, bulgu listesine düşer" }
-        - { ad: "Hendek", yazi: "Kazı, yatak, gömlek, baca ve geri dolgu ayrı ayrı; ağ tablosu altı sayfalık Excel" }
       cikti: "boy profili · hendek en kesiti · baca detay paftası"
-      sekiller:
-        - { dosya: "img/sekil/g02.png", alt: "Üç altyapı ağının boruları ve bacaları, arazi gizlenmiş 3B görünüm", not: "Üç ağ aynı çizimde · baca ve boru gövdeleri, arazi gizlenmiş 3B görünüm" }
-        - { dosya: "img/sekil/g03.png", alt: "Yamaçta ortak hendek en kesiti: içmesuyu borusu sekideki kendi yuvasında, baca hendek tabanında; altında alan tablosu", not: "Yamaçta ortak hendek en kesiti · içmesuyu Ø250 kendi yuvasında, baca tabanda · km 0+000" }
+      dosya: "img/sekil/g02.png"
+      alt: "Üç altyapı ağının boruları ve bacaları, arazi gizlenmiş 3B görünüm"
     - capa: "yol-ve-arazi"
       sayfa: "/yol-ve-arazi"
       baslik: "Yol ve arazi"
       ozet: "Ölçüm noktasından kütle dağılımına kadar yol projesinin tamamı."
-      satirlar:
-        - { ad: "Arazi", yazi: "Nokta, TIN yüzey, LAS/LAZ nokta bulutu, sondaj kolonları ve log paftası, uydu ve kurum altlığı" }
-        - { ad: "Güzergâh", yazi: "Kurp ve klotoid, KGM'ye göre dever" }
-        - { ad: "Koridor", yazi: "KGM tip kesit kütüphanesi, eşdüzey ve dönel kavşak" }
-        - { ad: "Kübaj", yazi: "Kazı ve dolgu hacmi, zemin sınıfı, saha tesviyesi, taşıma dengeli kütle dağılımı, dönemsel kübaj" }
       cikti: "boyuna profil · en kesit paftaları · kübaj cetveli"
-      sekiller:
-        - { dosya: "img/sekil/y08.png", alt: "Boy profili: arazi, kırmızı hat, kot, geometri ve dever bantları", not: "Tepe Geçidi boy profili · kotlar, yatay ve düşey geometri, dever" }
+      dosya: "img/sekil/y08.png"
+      alt: "Boy profili: arazi, kırmızı hat, kot, geometri ve dever bantları"
     - capa: "3b-model"
       sayfa: "/3b-model-ve-denetim"
       baslik: "3B model ve denetim"
       ozet: "Bina, tesisat ve peyzaj tek modelde. Model kural paketiyle denetlenir; ilk paket peyzaj."
-      satirlar:
-        - { ad: "Yapı", yazi: "Kat, duvar, döşeme, kolon, kiriş, merdiven, çatı" }
-        - { ad: "Tesisat", yazi: "Temiz su, pis su, yağmur ve ısıtma hatları" }
-        - { ad: "Peyzaj", yazi: "Yol, otopark, yeşil alan, oyun ve spor alanları araziye oturur" }
-        - { ad: "Denetim", yazi: "Her kural kaynağı ve madde numarasıyla; aykırı olan kırmızı görünür" }
       cikti: "IFC 4.3 · glTF · inşaat filmi"
-      sekiller:
-        - { dosya: "img/sekil/g12.png", alt: "İki kule, podyum ve peyzaj; ATA CAD 3B modeli", not: "Erguvan · iki kule, 96 daire, podyum ve peyzaj" }
+      dosya: "img/sekil/g12.png"
+      alt: "İki kule, podyum ve peyzaj; ATA CAD 3B modeli"
   en:
     - capa: "altyapi"
       sayfa: "/altyapi"
       baslik: "Infrastructure"
       ozet: "Sewer, stormwater and water supply networks, from the manhole to the trench quantities."
-      satirlar:
-        - { ad: "Network", yazi: "Manholes and pipes, levels from the institution's rules, several networks in one drawing; errors are fixed with one click" }
-        - { ad: "From existing data", yazi: "Build a network from the lines and text of an old drawing, from field surveys (GSI, CSV, Excel) or from LandXML" }
-        - { ad: "3D", yazi: "Manhole and pipe bodies below the terrain; x-ray view, show or hide network by network" }
-        - { ad: "Clashes", yazi: "Crossings between networks are marked in 3D and added to the findings list" }
-        - { ad: "Trench", yazi: "Excavation, bedding, surround, manholes and backfill separately; the network table is a six-sheet Excel file" }
       cikti: "longitudinal profile · trench cross-section · manhole detail sheet"
-      sekiller:
-        - { dosya: "img/sekil/g02.png", alt: "Pipes and manholes of three utility networks, 3D view with the terrain hidden", not: "Three networks in one drawing · manhole and pipe bodies, 3D view with the terrain hidden" }
-        - { dosya: "img/sekil/g03.png", alt: "Shared trench cross-section on a slope: the water pipe in its own bench, the manhole at the trench bottom; area table below", not: "Shared trench cross-section on a slope · Ø250 water pipe in its own bench, manhole at the bottom · km 0+000" }
+      dosya: "img/sekil/g02.png"
+      alt: "Pipes and manholes of three utility networks, 3D view with the terrain hidden"
     - capa: "yol-ve-arazi"
       sayfa: "/yol-ve-arazi"
       baslik: "Road and terrain"
       ozet: "The whole road project, from the survey point to the mass haul diagram."
-      satirlar:
-        - { ad: "Terrain", yazi: "Points, TIN surface, LAS/LAZ point cloud, borehole columns and log sheets, satellite imagery and institutional background maps" }
-        - { ad: "Alignment", yazi: "Curve and spiral (clothoid), superelevation per KGM" }
-        - { ad: "Corridor", yazi: "KGM typical section library, at-grade intersections and roundabouts" }
-        - { ad: "Volumes", yazi: "Cut and fill volume, soil class, site grading, haul-balanced mass haul diagram, periodic volumes (progress quantities)" }
       cikti: "longitudinal profile · cross-section sheets · earthwork volume schedule"
-      sekiller:
-        - { dosya: "img/sekil/y08.png", alt: "Longitudinal profile: terrain, design profile, level, geometry and superelevation bands", not: "Tepe Geçidi longitudinal profile · levels, horizontal and vertical geometry, superelevation" }
+      dosya: "img/sekil/y08.png"
+      alt: "Longitudinal profile: terrain, design profile, level, geometry and superelevation bands"
     - capa: "3b-model"
       sayfa: "/3b-model-ve-denetim"
       baslik: "3D model and compliance check"
       ozet: "Building, services and landscape in one model. The model is checked against a rule set; the first set is landscape."
-      satirlar:
-        - { ad: "Structure", yazi: "Storey, wall, slab, column, beam, stair, roof" }
-        - { ad: "Services", yazi: "Clean water, waste water, rainwater and heating lines" }
-        - { ad: "Landscape", yazi: "Road, car park, green area, play and sports areas sit on the terrain" }
-        - { ad: "Check", yazi: "Every rule shows its source and article number; what is non-compliant appears in red" }
       cikti: "IFC 4.3 · glTF · construction sequence animation"
-      sekiller:
-        - { dosya: "img/sekil/g12.png", alt: "Two towers, podium and landscape; ATA CAD 3D model", not: "Erguvan · two towers, 96 apartments, podium and landscape" }
-
-olculer:
-  tr:
-    - { sayi: "12", yazi: "istemde iki kule ve peyzaj" }
-    - { sayi: "1 sa 30 dk", yazi: "parselden IFC'ye" }
-    - { sayi: "7", yazi: "istemde yol, ağ, bina" }
-  en:
-    - { sayi: "12", yazi: "prompts for two towers and landscape" }
-    - { sayi: "1 h 30 min", yazi: "from the parcel to IFC" }
-    - { sayi: "7", yazi: "prompts for road, network, building" }
+      dosya: "img/sekil/g12.png"
+      alt: "Two towers, podium and landscape; ATA CAD 3D model"
 
 guvence:
   tr:
     - "Her işlem ekranda görünür ve tek adımda geri alınır."
     - "Onay eşiğini siz belirlersiniz."
-    - "ATA CAD yapay zekâ için ek ücret almaz; kendi üyeliğinizi kullanırsınız."
+    - "ATA CAD bu bağlantı için ek ücret almaz; kendi üyeliğinizi kullanırsınız."
   en:
     - "Every action is visible on screen and can be undone in one step."
     - "You set the approval threshold."
-    - "ATA CAD charges nothing extra for AI; you use your own subscription."
+    - "ATA CAD charges nothing extra for this connection; you use your own subscription."
 
-ciktilar:
+# "Ata'ya sor" soruları; kod = img/film/<kod>.jpg ve sor/<kod>.v1.mp4
+sorular:
   tr:
-    - { ad: "Boyuna profil paftası", bicim: "DXF" }
-    - { ad: "En kesit paftaları", bicim: "DXF" }
-    - { ad: "Kübaj cetveli", bicim: "XLSX · CSV" }
-    - { ad: "Kütle dağılımı", bicim: "DXF" }
-    - { ad: "Dönemsel kübaj", bicim: "XLSX" }
-    - { ad: "Altyapı ağ tablosu", bicim: "XLSX" }
-    - { ad: "Hendek en kesiti · baca detayı", bicim: "DXF" }
-    - { ad: "Denetim raporu", bicim: "XLSX · PDF · DXF" }
-    - { ad: "Güzergâh ve yüzey verisi", bicim: "LandXML" }
-    - { ad: "3B model", bicim: "IFC 4.3 · glTF" }
+    - { kod: "ankraj", soru: "Ankrajlar nereye değiyor?", cevap: "Kazığın içinden geçiyor.", aciklama: "5 ankraj, 15 kazıkla çakışıyor." }
+    - { kod: "kesit", soru: "Kesitler çizildi mi?", cevap: "Hazır.", aciklama: "Zemin, yapı ve kazıklar aynı kesitte." }
+    - { kod: "boru", soru: "İstinatla altyapı çakışıyor mu?", cevap: "Burada.", aciklama: "Borular istinat kazıklarının içinden geçiyor." }
+    - { kod: "temel", soru: "Temel neye oturuyor?", cevap: "Havada.", aciklama: "Blok temeli doğal zemine değil, dolguya oturuyor." }
+    - { kod: "otopark", soru: "Otopark temiz mi?", cevap: "Beş boru.", aciklama: "Borular kapalı otoparkın içinde kalıyor." }
+    - { kod: "baca", soru: "Bu baca nerede?", cevap: "Temelin içinde.", aciklama: "Baca, istinat duvarının temeline denk geliyor." }
+    - { kod: "pafta", soru: "Paftalar birbirini tutuyor mu?", cevap: "Tutmuyor.", aciklama: "Bir paftada geçit olan yerde öbüründe duvar var." }
+    - { kod: "yolalti", soru: "Yolun altında ne var?", cevap: "Hepsi.", aciklama: "Bütün hatlar aynı modelde." }
+    - { kod: "mekanik", soru: "Mekanik kısmı modelleyip çıkar.", cevap: "76 parça.", aciklama: "Pompadan vanaya her parça ayrı nesne." }
   en:
-    - { ad: "Longitudinal profile sheet", bicim: "DXF" }
-    - { ad: "Cross-section sheets", bicim: "DXF" }
-    - { ad: "Earthwork volume schedule", bicim: "XLSX · CSV" }
-    - { ad: "Mass haul diagram", bicim: "DXF" }
-    - { ad: "Periodic volumes", bicim: "XLSX" }
-    - { ad: "Utility network table", bicim: "XLSX" }
-    - { ad: "Trench cross-section · manhole detail", bicim: "DXF" }
-    - { ad: "Compliance report", bicim: "XLSX · PDF · DXF" }
-    - { ad: "Alignment and surface data", bicim: "LandXML" }
-    - { ad: "3D model", bicim: "IFC 4.3 · glTF" }
+    - { kod: "ankraj", soru: "What do the anchors touch?", cevap: "They run through the piles.", aciklama: "5 anchors clash with 15 piles." }
+    - { kod: "kesit", soru: "Are the sections drawn?", cevap: "Ready.", aciklama: "Ground, building and piles in the same section." }
+    - { kod: "boru", soru: "Do the retaining walls clash with the utilities?", cevap: "Right here.", aciklama: "Pipes run through the retaining wall piles." }
+    - { kod: "temel", soru: "What does the foundation sit on?", cevap: "Mid-air.", aciklama: "The block foundation sits on fill, not on natural ground." }
+    - { kod: "otopark", soru: "Is the car park clear?", cevap: "Five pipes.", aciklama: "The pipes fall inside the enclosed car park." }
+    - { kod: "baca", soru: "Where is this manhole?", cevap: "Inside the footing.", aciklama: "The manhole falls on the footing of the retaining wall." }
+    - { kod: "pafta", soru: "Do the sheets agree?", cevap: "They do not.", aciklama: "One sheet shows a passage where the other shows a wall." }
+    - { kod: "yolalti", soru: "What is under the road?", cevap: "Everything.", aciklama: "All the lines are in the same model." }
+    - { kod: "mekanik", soru: "Model the mechanical part and take it apart.", cevap: "76 parts.", aciklama: "From pump to valve, every part is a separate object." }
+
+# proje analizi: dört adım
+akis:
+  tr:
+    - { ad: "Pafta", yazi: "Disiplinlerin çizimleri açılır." }
+    - { ad: "Model", yazi: "Kazık, temel, boru, duvar ve zemin aynı modelde kurulur." }
+    - { ad: "Tarama", yazi: "Gövdeler karşılaştırılır: iç içe, üstünden geçiyor, yakın." }
+    - { ad: "Bulgu", yazi: "Her çakışma yeri, ölçüsü ve açıklamasıyla listelenir." }
+  en:
+    - { ad: "Sheet", yazi: "The drawings of each discipline are opened." }
+    - { ad: "Model", yazi: "Piles, foundations, pipes, walls and ground are built in one model." }
+    - { ad: "Scan", yazi: "Bodies are compared: overlapping, crossing, close." }
+    - { ad: "Finding", yazi: "Every clash is listed with its place, measure and description." }
+
+bulguSayisi: 22
+bulgular:
+  tr:
+    - { kod: "b1", yazi: "Borular istinat kazıklarının içinden geçiyor" }
+    - { kod: "b2", yazi: "Baca, kazıklı perdenin tam üstüne geliyor" }
+    - { kod: "b3", yazi: "İstinat kazıkları temel kazıklarıyla aynı yerde" }
+    - { kod: "b4", yazi: "Blok temeli doğal zemine değil dolguya oturuyor" }
+    - { kod: "b5", yazi: "İstinat duvarı bina temelinin içinde kalıyor" }
+    - { kod: "b6", yazi: "İki ayrı hattın borusu birbirine değiyor" }
+  en:
+    - { kod: "b1", yazi: "Pipes run through the retaining wall piles" }
+    - { kod: "b2", yazi: "A manhole lands right on top of the piled wall" }
+    - { kod: "b3", yazi: "Retaining wall piles share the same place as foundation piles" }
+    - { kod: "b4", yazi: "The block foundation sits on fill, not on natural ground" }
+    - { kod: "b5", yazi: "The retaining wall falls inside the building foundation" }
+    - { kod: "b6", yazi: "Pipes of two separate lines touch each other" }
+
+# durum: sabit etiket · surum: params.surum o sürüme ulaşınca "çalışıyor" olur
+taramalar:
+  tr:
+    - { ad: "Ağlar arası çakışma", yazi: "Boru ve bacaların kesiştiği yerler 3B'de işaretlenir.", durum: "calisiyor" }
+    - { ad: "Yönetmelik denetimi", yazi: "Her kural kaynağı ve madde numarasıyla; ilk paket peyzaj.", durum: "calisiyor" }
+    - { ad: "Yapılar arası çakışma", yazi: "İstinat temeli, kazık, boru ve baca birlikte taranır.", surum: "1.0.4" }
+    - { ad: "Revizyon farkı", yazi: "İki pafta arasında ne eklendi, ne silindi, ne kaydı.", surum: "1.0.4" }
+    - { ad: "Bitmiş zemin", yazi: "Paftadaki kotlardan arazi yüzeyi kurulur.", surum: "1.0.4" }
+  en:
+    - { ad: "Clashes between networks", yazi: "Places where pipes and manholes cross are marked in 3D.", durum: "calisiyor" }
+    - { ad: "Compliance check", yazi: "Every rule with its source and article number; the first set is landscape.", durum: "calisiyor" }
+    - { ad: "Clashes between structures", yazi: "Retaining footings, piles, pipes and manholes are scanned together.", surum: "1.0.4" }
+    - { ad: "Revision difference", yazi: "What was added, deleted or moved between two sheets.", surum: "1.0.4" }
+    - { ad: "Finished ground", yazi: "A terrain surface is built from the levels on the sheet.", surum: "1.0.4" }
 
 form_alanlari: ["altyapi", "yol", "bina-peyzaj", "kazi-arazi"]

@@ -20,7 +20,7 @@
       <div class="metin">
         <h3>{{ $v.baslik }}</h3>
         <p class="soluk">{{ $v.yazi }}</p>
-        {{- with $v.sure }}<span class="kunye-satir">{{ . }}</span>{{ end }}
+        {{- if or $v.sure $v.tur }}<span class="kunye-satir">{{ $v.sure }}{{ if and $v.sure $v.tur }} · {{ end }}{{ $v.tur }}</span>{{ end }}
         <ol class="bolum-liste" aria-label="{{ i18n "demolar.bolumler" }}">
           {{- range .bolumler }}
           <li><a href="{{ $adres }}#t={{ .t }}" data-atla="{{ .t }}"><span>{{ div .t 60 }}:{{ printf "%02d" (mod .t 60) }}</span>{{ index . $dil | default .tr }}</a></li>
@@ -30,6 +30,8 @@
     </div>
     {{- end }}
   </div></section>
+
+  {{ partial "ata-sor.html" (dict "sayfa" . "kutular" false "baslik" (i18n "demolar.sahne")) }}
 
   <section class="blok" id="kisa"><div class="ic">
     <div class="blok-bas">

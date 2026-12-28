@@ -31,12 +31,8 @@ other = "tek program."
 other = "ATA CAD yolu, altyapı ağını ve 3B modeli aynı dosyada çizer. Kübaj, pafta ve metraj o modelden çıkar. Başka bir CAD lisansı gerekmez."
 [giris.dene]
 other = "30 gün ücretsiz deneyin"
-[giris.videolar]
-other = "Videoları izle"
 [giris.sozDene]
 other = "Kart bilgisi istenmez"
-[giris.sozVideolar]
-other = "Kurulum gerekmez"
 [giris.surum]
 other = "Sürüm"
 [giris.isletim]
@@ -77,10 +73,6 @@ other = "Çıktı:"
 # yapay zekâ
 [ajan.etiket]
 other = "Yapay zekâ ile"
-[ajan.baslik]
-other = "Söyle, çizilsin."
-[ajan.metin]
-other = "ATA CAD kendi Claude hesabınıza bağlanır. İsteği Türkçe yazarsınız, program komutları sizin ekranınızda çalıştırır."
 [ajan.istem]
 other = "İstem"
 [ajan.istemYer]
@@ -91,8 +83,6 @@ other = "Yamaçtaki parsele üç katlı bir villa kur: bodrum havuz terasına a�
 other = "Villa kuruldu · peyzaj araziye oturdu · odalar döşendi"
 [ajan.sekilAlt]
 other = "Yamaçta üç katlı villa: konsol teras, cam cephe, havuz ve bahçe; 3B görünüm"
-[ajan.sekilNot]
-other = "Zeytinli Ev · yapay zekânın program köprüsünden kurduğu villa"
 [ajan.sayfa]
 other = "Yapay zekâ sayfası"
 
@@ -100,21 +90,19 @@ other = "Yapay zekâ sayfası"
 [videolar.etiket]
 other = "Videolar"
 [videolar.baslik]
-other = "Programın kendi ekranından."
+other = "Filmden ekran kaydına."
 [videolar.metin]
-other = "Üç video da gerçek ekran kaydından kurgulandı."
+other = "Hangisi canlandırma, hangisi ekran kaydı; her videonun altında yazar."
 [videolar.kisa]
-other = "12 kısa demo"
+other = "{{ .sayi }} kısa demo"
 
 # çıktılar
-[teslim.etiket]
-other = "Çıktılar"
 [teslim.baslik]
 other = "Veri sizde kalır."
 [teslim.metin]
-other = "Her çıktı açık formattadır ve başka programda açılır."
+other = "Çıktılar açık formatta:"
 [teslim.dwg]
-other = "DWG ve DXF dosyaları okunur; DWG'ye yazılmaz, çizim DXF olarak verilir."
+other = "DWG ve DXF okunur; DWG'ye yazılmaz."
 [teslim.sutun1]
 other = "Teslim edilen"
 [teslim.sutun2]
@@ -142,7 +130,7 @@ other = "Firma ya da kurum"
 [form.alan]
 other = "Çalışma alanı"
 [form.secenek.altyapi]
-other = "Altyapı (kanalizasyon, yağmursuyu, içmesuyu)"
+other = "Altyapı ağları"
 [form.secenek.yol]
 other = "Yol"
 [form.secenek.bina-peyzaj]
@@ -222,10 +210,12 @@ other = "KVKK sayfasına"
 other = "Uzun videolar"
 [demolar.bolumler]
 other = "Bölümler"
+[demolar.sahne]
+other = "Soru sahneleri"
 [demolar.kisa]
 other = "Kısa demolar"
 [demolar.kisaMetin]
-other = "Her biri tek bir işi gösterir ve uzun videolardan kesilmiştir. Sayfasında programın ne yaptığı ile mühendisin neye karar verdiği ayrı yazılır."
+other = "Her biri tek bir işi gösterir ve uzun ekran kayıtlarından kesilmiştir. Sayfasında programın ne yaptığı ile mühendisin neye karar verdiği ayrı yazılır."
 [demolar.suzgec]
 other = "Çalışma alanına göre süz"
 [demoalan.altyapi]
@@ -256,3 +246,127 @@ other = "Sonraki"
 other = "Bu pafta bulunamadı."
 [yok.metin]
 other = "Aradığınız sayfa kaldırılmış ya da adresi değişmiş olabilir."
+
+# ana sayfa: yeni bölümler
+[giris.cip]
+other = "Yeni film"
+[giris.cipMetin]
+other = "Proje hazır mı? · {{ .sure }}"
+[giris.film]
+other = "Filmi izle"
+[giris.sozFilm]
+other = "Süresi {{ .sure }}"
+[film.baslik]
+other = "Proje hazır mı?"
+[film.metin]
+other = "Saat 23.47. Sabah kazı başlıyor ve bu soru geliyor. Ata projenin altından girip üstünden çıkıyor."
+[film.izle]
+other = "Filmi izle · {{ .sure }}"
+[film.not]
+other = "Canlandırma film. Bulgular gerçek projelerden. Filmdeki sohbet paneli henüz indirilen sürümde yok."
+[sor.etiket]
+other = "Ata'ya sor"
+[sor.baslik]
+other = "Sor, yerini göstersin."
+[sor.metin]
+other = "Bir soru seçin, filmdeki cevabını izleyin."
+[sor.liste]
+other = "Sorular"
+[sor.not]
+other = "Sahneler canlandırma filminden, bulgular gerçek projelerden. Bugün neyin çalıştığı Yetenekler sayfasında yazar."
+[sor.hesap.baslik]
+other = "Claude hesabınızdan"
+[sor.hesap.metin]
+other = "ATA CAD kendi Claude hesabınıza bağlanır. İsteği Claude'a Türkçe yazarsınız, iş programda, gözünüzün önünde yapılır."
+[sor.panel.baslik]
+other = "Programın içinden"
+[sor.panel.metin]
+other = "Ata çizimin yanındaki panele yerleşir. Soruyu oraya yazarsınız; PDF, Excel ve resim de ekleyebilirsiniz."
+[analiz.etiket]
+other = "Proje analizi"
+[analiz.baslik]
+other = "Hatayı şantiyede değil, ekranda bulun."
+[analiz.metin]
+other = "Mimari, statik, altyapı ve peyzaj ayrı paftalarda çizilir, sahada aynı yerde buluşur. ATA CAD hepsini tek modelde birleştirir ve birbirine değdikleri yeri gösterir."
+[analiz.bekleyen]
+other = "Bugün indirilen {{ .surum }} sürümü altyapı ağları arasındaki çakışmayı bulur. Kazık, temel, duvar ve boruyu birlikte tarama sıradadır."
+[analiz.sayi]
+other = "uyuşmazlık, gerçek bir konut projesinde. Altısı:"
+[analiz.onceki]
+other = "Önceki bulgular"
+[analiz.sonraki]
+other = "Sonraki bulgular"
+[analiz.serit]
+other = "Bulgular"
+[analiz.listeBaslik]
+other = "Neyi tarar, neyi kıyaslar"
+[analiz.sekilAlt]
+other = "Çakışmalar sekmesi: iç içe, üstünden geçiyor ve yakın başlıkları altında bulgular; ölçüsü ve açıklamasıyla"
+[analiz.sekilNot]
+other = "Çakışmalar sekmesi · örnek dosya"
+[analiz.sayfa]
+other = "Proje analizi sayfası"
+[model.baslik]
+other = "Söyle, çizilsin. Sonra çevir."
+[model.metin]
+other = "Bu villayı yapay zekâ programın içinde kurdu. Gördüğünüz video değil, programdan alınan modelin kendisi: çevirin, katlarını açın."
+[model.ad]
+other = "Zeytinli Ev, döndürülebilen 3B model. Ok tuşlarıyla çevrilir."
+[model.ipucu]
+other = "Sürükleyerek çevirin"
+[model.durum]
+other = "332 nesne · 62.346 üçgen · ATA CAD'in glTF çıktısı"
+[model.hata]
+other = "Bu tarayıcıda 3B model açılamadı; durağan görüntü gösteriliyor."
+[model.kat]
+other = "Kat seçimi"
+[model.butun]
+other = "Bütün"
+[model.ust]
+other = "Üst kat"
+[model.zemin]
+other = "Zemin kat"
+[model.bodrum]
+other = "Bodrum"
+[model.yakinlas]
+other = "Yakınlaş"
+[model.uzaklas]
+other = "Uzaklaş"
+[kiyas.etiket]
+other = "Görselleştirme"
+[kiyas.baslik]
+other = "Modelden görsele."
+[kiyas.metin]
+other = "Solda programın 3B modeli. Sağda aynı açı, program dışındaki bir yapay zekâ aracıyla görselleştirildi. Çizgiyi sürükleyin."
+[kiyas.surgu]
+other = "Model ile görsel arasındaki çizgi"
+[kiyas.sol]
+other = "ATA CAD modeli"
+[kiyas.sag]
+other = "Yapay zekâ görseli"
+[kiyas.solAlt]
+other = "İki kule, programın 3B modeli"
+[kiyas.sagAlt]
+other = "Aynı açı, yapay zekâ ile görselleştirilmiş"
+[yenilik.etiket]
+other = "Yenilikler"
+[yenilik.baslik]
+other = "Kasımdan bu yana."
+[yenilik.metin]
+other = "Programa eklenen yeniliklerden altısı."
+[yenilik.bekleyen]
+other = "İndirilen {{ .surum }} sürümünde henüz yoklar."
+[yenilik.hepsi]
+other = "Bütün yenilikler"
+[yenilikalan.3b]
+other = "3B model"
+[yenilikalan.yol]
+other = "Yol ve arazi"
+[yenilikalan.altyapi]
+other = "Altyapı"
+[yenilikalan.kesit]
+other = "Kesit"
+[yenilikalan.analiz]
+other = "Proje analizi"
+[yenilikalan.cekirdek]
+other = "Çizim"

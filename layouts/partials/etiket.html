@@ -1,0 +1,4 @@
+{{- /* Durum etiketi. Girdi: dict "durum" <boş|calisiyor|siradaki> "surum" <boş|"1.0.4"> "sessiz" <true = "calisiyor" basılmaz> */ -}}
+{{- $d := .durum }}
+{{- if and (not $d) .surum }}{{ $d = partial "surum-durumu.html" .surum }}{{ end }}
+{{- if and $d (not (and .sessiz (eq $d "calisiyor"))) }}<span class="durum {{ $d }}">{{ i18n (printf "durum.%s" $d) }}</span>{{ end -}}

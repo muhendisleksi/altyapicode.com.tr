@@ -31,6 +31,11 @@ defaultContentLanguageInSubdir = false
     pageRef = "/3b-model-ve-denetim"
     weight = 30
   [[languages.tr.menus.main]]
+    identifier = "proje-analizi"
+    name = "Proje analizi"
+    pageRef = "/proje-analizi"
+    weight = 35
+  [[languages.tr.menus.main]]
     identifier = "yapay-zeka"
     name = "Yapay zekâ"
     pageRef = "/yapay-zeka"
@@ -68,6 +73,11 @@ defaultContentLanguageInSubdir = false
     name = "3D model"
     pageRef = "/3b-model-ve-denetim"
     weight = 30
+  [[languages.en.menus.main]]
+    identifier = "proje-analizi"
+    name = "Project analysis"
+    pageRef = "/proje-analizi"
+    weight = 35
   [[languages.en.menus.main]]
     identifier = "yapay-zeka"
     name = "AI"

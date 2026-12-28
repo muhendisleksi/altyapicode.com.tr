@@ -1,0 +1,42 @@
+{{ define "main" }}
+<article class="sayfa">
+  <div class="ic">
+    <header class="blok-bas">
+      {{- with .Params.ustEtiket }}<span class="ust-etiket">{{ . }}</span>{{ end }}
+      <h1>{{ .Title }}</h1>
+      {{- with .Params.ozet }}<p>{{ . }}</p>{{ end }}
+    </header>
+  </div>
+
+  <section class="blok"><div class="ic">
+    <div class="yenilik">
+      {{- range where site.Data.yenilikler "one_cikan" true }}
+      {{ partial "yenilik-karti.html" . }}
+      {{- end }}
+    </div>
+  </div></section>
+
+  <section class="blok"><div class="ic">
+    {{- $dil := site.Language.Lang }}
+    {{- range $alan := slice "3b" "yol" "altyapi" "kesit" "analiz" "cekirdek" }}
+    {{- $kalan := slice }}
+    {{- range site.Data.yenilikler }}
+    {{- if and (eq .alan $alan) (not .one_cikan) }}{{ $kalan = $kalan | append . }}{{ end }}
+    {{- end }}
+    {{- with $kalan }}
+    <div class="yeni-alan">
+      <h2>{{ i18n (printf "yenilikalan.%s" $alan) }}</h2>
+      <ul class="yeni-liste">
+        {{- range . }}
+        {{- $m := index . $dil | default .tr }}
+        <li><b>{{ $m.baslik }}</b><span>{{ $m.yazi }}</span>{{ partial "etiket.html" (dict "surum" .surum) }}</li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- end }}
+    {{- end }}
+  </div></section>
+</article>
+
+{{ partial "deneme-blogu.html" . }}
+{{ end }}
