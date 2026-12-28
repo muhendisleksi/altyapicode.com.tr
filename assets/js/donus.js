@@ -8,9 +8,13 @@
   var mod=function(a){return((a%TUR)+TUR)%TUR};
   // açı -> film anı: karenin ortasına gidilir, iki kare arasında kalınmaz
   function an(v){var n=+v.dataset.kare;return(Math.round(mod(aci)/TUR*n)%n+.5)/+v.dataset.hiz}
-  // film bütün iner, sonra sarılır: aralık isteği desteklemeyen sunucuda da açıya gidilebilsin
-  function yukle(v){if(v._iner)return;v._iner=true;var duz=function(){v.onerror=function(){k.classList.remove('hazir')};v.src=v.dataset.src;v.load()};
-    fetch(v.dataset.src).then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(b){v.onerror=duz;v.src=URL.createObjectURL(b)}).catch(duz)}
+  // inerken oynar; sunucu geçici hata verirse (503) üç kez daha denenir, olmazsa durağan görsel kalır
+  function yukle(v){if(v._iner)return;v._iner=true;var n=0;v.preload='auto';
+    v.onerror=function(){
+      if(n++<3){setTimeout(function(){v.src=v.dataset.src;v.load()},900*n);return}
+      v._iner=false;if(v===film.butun)k.classList.remove('hazir');
+      [].forEach.call(k.querySelectorAll('[data-sec]'),function(x){x.disabled=false;x.setAttribute('aria-pressed',String(x.dataset.sec===etkin))})};
+    v.src=v.dataset.src;v.load()}
   function hazir(v,f){if(v.readyState>=2)f();else v.addEventListener('loadeddata',f,{once:true})}
   function sar(v){if(v.seeking)return false;var t=an(v);if(Math.abs(v.currentTime-t)>.4/+v.dataset.hiz){v.currentTime=t;return false}return true}
   var son=0,once=0;
