@@ -75,14 +75,10 @@ other = "Çıktı:"
 other = "Yapay zekâ ile"
 [ajan.istem]
 other = "İstem"
-[ajan.istemYer]
-other = "Zeytinli Ev · tek sohbet"
 [ajan.istemMetin]
-other = "Yamaçtaki parsele üç katlı bir villa kur: bodrum havuz terasına açılsın, zemin kat güneye konsol çıksın ve V kolonlarla taşınsın, üst kat beşik çatılı olsun. Garajı, giriş avlusunu, havuzu ve bahçe yollarını ekle; odaları döşe."
-[ajan.istemSonuc]
-other = "Villa kuruldu · peyzaj araziye oturdu · odalar döşendi"
-[ajan.sekilAlt]
-other = "Yamaçta üç katlı villa: konsol teras, cam cephe, havuz ve bahçe; 3B görünüm"
+other = "\"Tüm yeteneklerini kullanarak bana 3b modellemede ne kadar iyisin göster. İstediğin çizimi ve kurguyu yapmakta serbestsin. üstyapı altyapı yollar... her türlü şeye izin veriyorum.\""
+[ajan.istemNot]
+other = "Yazıldığı gibi, düzeltilmeden."
 [ajan.sayfa]
 other = "Yapay zekâ sayfası"
 
@@ -309,15 +305,19 @@ other = "Proje analizi sayfası"
 [model.baslik]
 other = "Söyle, çizilsin. Sonra çevir."
 [model.metin]
-other = "Bu villayı yapay zekâ programın içinde kurdu. Gördüğünüz video değil, programdan alınan modelin kendisi: çevirin, katlarını açın."
+other = "Bu sahil pavyonunu yapay zekâ, tek istemle programın içinde kurdu. Gördüğünüz ATA CAD'in kendi Render görünümü: sürükleyip çevirin, çatısını kaldırın."
 [model.ad]
-other = "Zeytinli Ev, döndürülebilen 3B model. Ok tuşlarıyla çevrilir."
+other = "Sahil pavyonu, döndürülebilen sahne. Sol ve sağ ok tuşlarıyla çevrilir."
+[model.alt]
+other = "Dalga çatılı iki katlı sahil pavyonu, iskele, tekne ve su avlusu; Render görünümü"
 [model.ipucu]
 other = "Sürükleyerek çevirin"
+[model.isim]
+other = "Sahil pavyonu"
 [model.durum]
-other = "332 nesne · 62.346 üçgen · ATA CAD'in glTF çıktısı"
-[model.hata]
-other = "Bu tarayıcıda 3B model açılamadı; durağan görüntü gösteriliyor."
+other = "1.263 nesne · tek istem · Astra 6.3 ile kuruldu"
+[model.film]
+other = "Kuruluşunu izleyin · 2:48"
 [model.kat]
 other = "Kat seçimi"
 [model.butun]
@@ -326,18 +326,12 @@ other = "Bütün"
 other = "Üst kat"
 [model.zemin]
 other = "Zemin kat"
-[model.bodrum]
-other = "Bodrum"
-[model.yakinlas]
-other = "Yakınlaş"
-[model.uzaklas]
-other = "Uzaklaş"
 [kiyas.etiket]
 other = "Görselleştirme"
 [kiyas.baslik]
 other = "Modelden görsele."
 [kiyas.metin]
-other = "Solda programın 3B modeli. Sağda aynı açı, program dışındaki bir yapay zekâ aracıyla görselleştirildi. Çizgiyi sürükleyin."
+other = "Solda programın Render görünümü. Sağda aynı açı, program dışındaki bir yapay zekâ aracıyla görselleştirildi. Çizgiyi sürükleyin."
 [kiyas.surgu]
 other = "Model ile görsel arasındaki çizgi"
 [kiyas.sol]
@@ -345,9 +339,9 @@ other = "ATA CAD modeli"
 [kiyas.sag]
 other = "Yapay zekâ görseli"
 [kiyas.solAlt]
-other = "İki kule, programın 3B modeli"
+other = "Sahil pavyonu, programın 3B modeli"
 [kiyas.sagAlt]
-other = "Aynı açı, yapay zekâ ile görselleştirilmiş"
+other = "Aynı açı, gün batımında, yapay zekâ ile görselleştirilmiş"
 [yenilik.etiket]
 other = "Yenilikler"
 [yenilik.baslik]

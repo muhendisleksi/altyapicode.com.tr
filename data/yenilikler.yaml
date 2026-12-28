@@ -4,7 +4,7 @@
   alan: "3b"
   surum: "1.0.4"
   one_cikan: true
-  sekil: "img/sekil/n01.jpg"
+  sekil: "img/sekil/n07.jpg"
   tr: { baslik: "Render görünümü", yazi: "Güneş, düşen gölge ve gök ışığı. Modeli programın içinde ışığıyla görürsünüz." }
   en: { baslik: "Render view", yazi: "Sun, cast shadows and sky light. You see the model in its light inside the program." }
 - kod: "bitki"

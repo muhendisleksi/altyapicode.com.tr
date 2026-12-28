@@ -416,26 +416,25 @@ section.deneme>.ic{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items
 
 /* ── döndürülen model ── */
 .model-izgara{display:grid;grid-template-columns:minmax(0,8.4fr) minmax(0,3.6fr);gap:clamp(20px,3vw,36px);align-items:start}
-#model{position:relative;aspect-ratio:16/10.4;overflow:hidden;background:radial-gradient(120% 90% at 50% 38%,#34383d 0%,#1f2123 48%,#161514 100%)}
-#model canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y;opacity:0;transition:opacity .5s;outline-offset:-3px}
-#model canvas:active{cursor:grabbing}
-#model.hazir canvas{opacity:1}
-#model>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35;transition:opacity .5s}
-#model.hazir>img{opacity:0}
-#model.dustu>img{opacity:1}
-#model:not(.hazir) .kat-dugme,#model:not(.hazir) #model-ipucu{visibility:hidden}
-@media (scripting:none){#model>img{opacity:1}}
+#donus{position:relative;aspect-ratio:1600/1040;overflow:hidden;background:#c9cfd1;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;outline-offset:-3px}
+#donus.hazir:active{cursor:grabbing}
+#donus:not(.hazir){cursor:auto}
+#donus>img,#donus>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#donus>video{opacity:0;transition:opacity .35s}
+#donus>video.on{opacity:1}
+#donus:not(.hazir) .kat-dugme,#donus:not(.hazir) #donus-ipucu{visibility:hidden}
+#donus-ipucu{position:absolute;left:50%;top:14px;transform:translateX(-50%);padding:5px 12px;border-radius:3px;background:rgba(19,18,17,.72);color:var(--yazi);font-size:.86rem;pointer-events:none;transition:opacity .3s;white-space:nowrap}
+#donus.tutuldu #donus-ipucu{opacity:0}
 .kat-dugme{position:absolute;left:14px;bottom:14px;right:14px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none}
-.kat-dugme button{pointer-events:auto;font:inherit;font-size:.92rem;min-height:40px;padding:6px 14px;border-radius:3px;border:1px solid color-mix(in srgb,var(--yazi) 26%,transparent);background:rgba(19,18,17,.78);color:var(--yazi);cursor:pointer}
+.kat-dugme button{pointer-events:auto;font:inherit;font-size:.92rem;min-height:40px;padding:6px 14px;border-radius:3px;border:1px solid color-mix(in srgb,var(--yazi) 26%,transparent);background:rgba(19,18,17,.84);color:var(--yazi);cursor:pointer}
+.kat-dugme button:disabled{opacity:.6;cursor:progress}
 .kat-dugme button:hover{border-color:var(--yazi-2)}
 .kat-dugme button[aria-pressed=true]{background:var(--vurgu);border-color:var(--vurgu);color:#fff}
-.kat-dugme .bosluk{flex:1}
-.kat-dugme [data-yakin]{width:40px;padding:0;font-size:1.2rem}
-#model-ipucu{position:absolute;left:0;right:0;top:14px;text-align:center;font-size:.86rem;color:var(--yazi-2);pointer-events:none;transition:opacity .3s}
-#model.tutuldu #model-ipucu{opacity:0}
+.istem .istem-not{padding-top:0;font-size:.88rem;color:var(--yazi-3)}
+.ust-satir{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 
 /* ── modelden görsele ── */
-#kiyas{--x:50%;position:relative;aspect-ratio:1600/776;overflow:hidden;background:var(--panel)}
+#kiyas{--x:50%;position:relative;aspect-ratio:1970/948;overflow:hidden;background:var(--panel)}
 #kiyas img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #kiyas img+img{clip-path:inset(0 0 0 var(--x))}
 #kiyas::after{content:"";position:absolute;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
@@ -531,15 +530,14 @@ section.deneme>.ic{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items
   .akis li:nth-child(n+3)::before{display:none}
   .iki-surum{grid-template-columns:minmax(0,1fr)}
   .iki-surum div+div{border-left:0;border-top:1px solid var(--cizgi)}
-  #model{aspect-ratio:1/1.05}
+  #donus{aspect-ratio:1/1.05}
   #kiyas{aspect-ratio:4/3}
   .film>video:not(.film-asil){height:auto;aspect-ratio:3/4;min-height:0;max-height:86vh}
   .kat-dugme{gap:6px;left:10px;right:10px;bottom:10px}
   .kat-dugme button{padding:6px 11px}
-  .kat-dugme [data-yakin],.kat-dugme .bosluk{display:none}
 }
 @media (max-width:640px){
   .kaydir,.videolar.kaydir{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;padding-bottom:8px}
   .kaydir>*{flex:0 0 82%;scroll-snap-align:start}
 }
-@media (prefers-reduced-motion:reduce){#model canvas,#model>img,#model-ipucu{transition:none}}
+@media (prefers-reduced-motion:reduce){#donus>video,#donus-ipucu{transition:none}}

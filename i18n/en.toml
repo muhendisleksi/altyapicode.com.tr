@@ -75,14 +75,10 @@ other = "Output:"
 other = "With AI"
 [ajan.istem]
 other = "Prompt"
-[ajan.istemYer]
-other = "Zeytinli Ev · one chat · translated from Turkish"
 [ajan.istemMetin]
-other = "\"Build a three-storey villa on the sloping parcel: the basement opens onto the pool terrace, the ground floor cantilevers to the south on V columns, the upper floor has a gable roof. Add the garage, the entrance court, the pool and the garden paths; furnish the rooms.\""
-[ajan.istemSonuc]
-other = "Villa built · landscape draped on the terrain · rooms furnished"
-[ajan.sekilAlt]
-other = "Three-storey villa on a slope: cantilevered terrace, glazed facade, pool and garden; 3D view"
+other = "\"Use all your abilities and show me how good you are at 3D modelling. You are free to draw and design whatever you want. buildings infrastructure roads... I allow anything.\""
+[ajan.istemNot]
+other = "Translated from Turkish, otherwise as written."
 [ajan.sayfa]
 other = "AI page"
 
@@ -309,15 +305,19 @@ other = "Project analysis page"
 [model.baslik]
 other = "Say it, and it gets drawn. Then turn it."
 [model.metin]
-other = "The AI built this villa inside the program. This is not a video but the model itself, exported from the program: turn it, open its floors."
+other = "The AI built this seaside pavilion inside the program from a single prompt. What you see is ATA CAD's own Render view: drag to turn it, take the roof off."
 [model.ad]
-other = "Zeytinli Ev, a 3D model you can rotate. Use the arrow keys to turn it."
+other = "Seaside pavilion, a scene you can rotate. Use the left and right arrow keys to turn it."
+[model.alt]
+other = "Two-storey seaside pavilion with a wave roof, pier, boat and water court; Render view"
 [model.ipucu]
 other = "Drag to rotate"
+[model.isim]
+other = "Seaside pavilion"
 [model.durum]
-other = "332 objects · 62,346 triangles · glTF output of ATA CAD"
-[model.hata]
-other = "The 3D model could not be opened in this browser; a still image is shown."
+other = "1,263 objects · one prompt · built with Astra 6.3"
+[model.film]
+other = "Watch it being built · 2:48"
 [model.kat]
 other = "Floor selection"
 [model.butun]
@@ -326,18 +326,12 @@ other = "Whole"
 other = "Upper floor"
 [model.zemin]
 other = "Ground floor"
-[model.bodrum]
-other = "Basement"
-[model.yakinlas]
-other = "Zoom in"
-[model.uzaklas]
-other = "Zoom out"
 [kiyas.etiket]
 other = "Visualisation"
 [kiyas.baslik]
 other = "From model to image."
 [kiyas.metin]
-other = "On the left, the program's 3D model. On the right, the same view visualised with an AI tool outside the program. Drag the line."
+other = "On the left, the program's Render view. On the right, the same view visualised with an AI tool outside the program. Drag the line."
 [kiyas.surgu]
 other = "Line between model and image"
 [kiyas.sol]
@@ -345,9 +339,9 @@ other = "ATA CAD model"
 [kiyas.sag]
 other = "AI image"
 [kiyas.solAlt]
-other = "Two towers, the program's 3D model"
+other = "Seaside pavilion, the program's 3D model"
 [kiyas.sagAlt]
-other = "The same view, visualised with AI"
+other = "The same view at sunset, visualised with AI"
 [yenilik.etiket]
 other = "What's new"
 [yenilik.baslik]

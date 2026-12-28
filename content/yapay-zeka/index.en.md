@@ -6,7 +6,7 @@ description: "ATA CAD connects to your own Claude account. You write the request
 ustEtiket: "With AI"
 ozet: "You write the request in Turkish. ATA CAD connects to your own Claude account and runs the program commands on your screen."
 parcalar: ["model", "ata-sor"]
-betikler: ["ana", "model"]
+betikler: ["ana", "donus"]
 bolumler:
   - baslik: "How it works"
     metin: "In the current version you write the request from your own Claude account; ATA CAD connects to it and the commands run on your screen, in front of your eyes. A chat panel inside the program is in progress."

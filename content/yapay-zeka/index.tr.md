@@ -5,7 +5,7 @@ description: "ATA CAD kendi Claude hesabınıza bağlanır. İsteği Türkçe ya
 ustEtiket: "Yapay zekâ ile"
 ozet: "İsteği Türkçe yazarsınız. ATA CAD kendi Claude hesabınıza bağlanır ve program komutlarını sizin ekranınızda çalıştırır."
 parcalar: ["model", "ata-sor"]
-betikler: ["ana", "model"]
+betikler: ["ana", "donus"]
 bolumler:
   - baslik: "Nasıl çalışır"
     metin: "Bugünkü sürümde isteği kendi Claude hesabınızdan yazarsınız; ATA CAD o hesaba bağlanır ve komutlar sizin ekranınızda, gözünüzün önünde çalışır. Program içindeki sohbet paneli üzerinde çalışılıyor."

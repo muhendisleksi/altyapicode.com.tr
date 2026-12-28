@@ -18,7 +18,7 @@
 {{- with resources.Get "js/site.js" | minify | fingerprint }}
 <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" defer></script>
 {{- end }}
-{{- $b := .Params.betikler | default (cond .IsHome (slice "santiye" "ana" "model") slice) }}
+{{- $b := .Params.betikler | default (cond .IsHome (slice "santiye" "ana" "donus") slice) }}
 {{- range $b }}
 {{- with resources.Get (printf "js/%s.js" .) | minify | fingerprint }}
 <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" defer></script>
