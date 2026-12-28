@@ -28,6 +28,8 @@
   }
   tur.addEventListener('ended',function(){turda=false;aci=0;tur.currentTime=.5/FPS});
   kur.addEventListener('canplaythrough',function(){setTimeout(iste,600)},{once:true});
+  // Yavaş bağlantıda 'canplaythrough' gelmeyebiliyor (canlıda 8 Mbit'te ölçüldü, 2026-12-28): kuruluş filmi bütün inince de istenir.
+  ['progress','timeupdate'].forEach(function(o){kur.addEventListener(o,function(){var b=kur.buffered;if(!istendi&&b.length&&b.end(b.length-1)>=kur.duration-.2)iste()})});
   kur.addEventListener('ended',don);
   function oynat(){var s=kur.play();if(s)s.catch(function(){if(kur.paused&&kip==='kur'&&!kur.ended&&kur.currentTime<.1)kur.currentTime=SURE-.05})}   // kendiliğinden oynatma kapalıysa bitmiş hâl görünür
   function basla(i){bekleyen=false;turda=false;tur.pause();goster('kur');kur.currentTime=az?(BAS[i+1]||SURE)-.1:BAS[i]+.02;if(!az)oynat()}
