@@ -82,24 +82,33 @@ p{margin:0}
 
 /* ── giriş ── */
 .giris{position:relative;overflow:hidden;border-bottom:1px solid var(--cizgi)}
-/* Görsel kutudan geniş: yol sağa kayar, düğme satırındaki Ata'nın arkası arazi kalır. */
-.giris img{position:absolute;inset:0 auto 0 0;width:120%;max-width:none;height:100%;object-fit:cover;object-position:50% 50%}
-/* Canlı sahne (santiye.js) sağda, çerçevesiz; sola doğru kararır ki başlık okunaklı kalsın. */
-.giris .giris-sahne{position:absolute;right:0;top:50%;transform:translateY(-50%);width:min(48%,1000px)}
-.giris::after{content:"";position:absolute;inset:0;pointer-events:none;background:
-  linear-gradient(90deg,color-mix(in srgb,var(--zemin) 92%,transparent) 0%,color-mix(in srgb,var(--zemin) 70%,transparent) 40%,transparent 62%)}
-.lejant b{font-weight:500;color:var(--yazi);font-variant-numeric:tabular-nums}
-
-/* ── şantiye sahnesi ── */
-.santiye{position:relative;min-width:0}
-.santiye canvas{display:block;width:100%;aspect-ratio:640/450}
-.santiye .ata{position:absolute;left:0;top:0;width:13%;min-width:52px;height:auto;pointer-events:none;will-change:transform;visibility:hidden}
-.santiye.canli .ata{visibility:visible}
-.santiye.cerceveli{border:1px solid var(--cizgi);background:var(--panel)}
+/* Sahne (giris.js) sağda, çerçevesiz: filmin zemini sayfanın zeminidir. Tur sırasında blok başlığa değmesin diye sağdan %5 taşar. */
+.giris-sahne{position:absolute;z-index:1;inset:40px -5% 18px auto;width:61%;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;outline-offset:-4px}
+.giris-sahne.tutuldu{cursor:grabbing}
+.giris-sahne video{position:absolute;left:0;top:50%;width:100%;height:auto;aspect-ratio:1440/952;transform:translateY(-50%);pointer-events:none}
+.giris-sahne>#sahne-tur{opacity:0;transition:opacity .25s}
+.giris-sahne[data-kip=tur]>#sahne-tur{opacity:1}
+.giris-sahne .ata{position:absolute;left:0;top:0;width:58px;height:58px;pointer-events:none;will-change:transform}
+.giris-sahne .et{position:absolute;left:0;top:0;pointer-events:none;display:grid;padding:6px 11px 7px;border-radius:3px;background:rgba(19,18,17,.88);white-space:nowrap;line-height:1.25;opacity:0;transition:opacity .25s}
+.giris-sahne .et.acik{opacity:1}
+.et span{font-size:.82rem;color:var(--r)}
+.et b{font:500 1.02rem var(--veri);font-variant-numeric:tabular-nums}
+.et::after{content:"";position:absolute;left:var(--u,14px);top:100%;width:1.5px;height:32px;background:var(--r)}
+/* Yazı katmanı sahnenin üstündedir; boş yeri tutmayı engellemesin. */
+.giris>.ic{pointer-events:none}
+.giris>.ic a,.adimlar{pointer-events:auto}
+.giris .ic.giris-alt{z-index:3;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:end;gap:12px 40px;padding-block:0 18px}
+.giris-alt p{font-family:var(--veri);font-size:.76rem;color:var(--yazi-2)}
+.adimlar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.adimlar button{appearance:none;background:none;border:0;padding:0;color:var(--yazi-2);font:inherit;font-size:.95rem;text-align:left;min-height:44px;cursor:pointer;display:grid;gap:8px;align-content:end}
+.adimlar button::after{content:"";height:3px;border-radius:2px;background:linear-gradient(90deg,var(--vurgu) calc(var(--p,0)*100%),#4a453f 0)}
+.adimlar button:hover,.adimlar button[aria-current=step]{color:var(--yazi)}
+.adimlar button[aria-current=step]{font-weight:600}
 .giris .ic{position:relative;z-index:1;padding-block:clamp(56px,9vw,120px) clamp(40px,6vw,72px);display:grid;gap:26px}
-.giris p.alt{max-width:34em;font-size:1.15rem;color:var(--yazi)}
-/* Başlık sahnenin üstüne taşmasın: genişlik harf boyuna bağlı (Türkçe ilk satır 7,5em sığar, uzun İngilizce satır kırılır). */
-.giris h1{max-width:7.7em}
+.giris p.alt{max-width:min(27em,42vw);font-size:1.15rem;color:var(--yazi)}
+/* Başlık sahnenin üstüne taşmasın: iki dilde de üç satır (ARAZİDEN · HAKEDİŞE, · TEK PROGRAM.). */
+.giris h1{max-width:5.9em;font-size:clamp(3rem,6.5vw,5.9rem)}
+.giris .kunye{max-width:42vw}
 .giris h1 em{font-style:normal;color:var(--vurgu-metin)}
 .giris-eylem{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 /* Maskot düğme satırını yükseltmesin: kutusu satırdan yukarı ve aşağı taşar. */
@@ -110,10 +119,6 @@ p{margin:0}
 .ata-soz.acik{opacity:1;transform:none}
 .sira{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .kunye{font-family:var(--veri);font-size:.8rem;color:var(--yazi-2);display:flex;gap:6px 18px;flex-wrap:wrap}
-.giris .ic.lejant{display:flex;gap:8px 22px;padding-block:0 18px;flex-wrap:wrap;font-family:var(--veri);font-size:.76rem;color:var(--yazi-2)}
-.lejant i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:8px}
-.lejant .kazi{background:var(--kazi)}
-.lejant .dolgu{background:var(--dolgu)}
 
 /* ── kurum şeridi ── */
 .kurum .ic{display:flex;align-items:center;gap:18px 36px;flex-wrap:wrap;padding-block:26px}
@@ -486,13 +491,17 @@ section.deneme>.ic{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items
   .antet-kutu div:nth-child(-n+2){border-top:0}
   .antet-kutu div:nth-child(even){border-left:1px solid var(--yazi-3)}
   .antet-kutu div:last-child:nth-child(odd){grid-column:1/-1}
-  .giris::after{background:linear-gradient(0deg,var(--zemin) 0%,color-mix(in srgb,var(--zemin) 88%,transparent) 55%,color-mix(in srgb,var(--zemin) 55%,transparent) 100%)}
   .giris-eylem{flex-direction:column-reverse;align-items:flex-start}
   .giris-eylem .ata{margin-block:0}
   .ata-soz{display:none}
   .giris{display:flex;flex-direction:column}
-  .giris .giris-sahne{position:relative;z-index:1;top:auto;right:auto;transform:none;width:100%;order:2}
-  .giris .ic.lejant{order:3}
+  .giris-sahne{position:relative;inset:auto;width:100%;aspect-ratio:1440/952;order:2;margin-top:-6px}
+  .giris-sahne .ata{width:46px;height:46px}
+  .giris p.alt,.giris .kunye{max-width:none}
+  .et b{font-size:.92rem}
+  .giris .ic.giris-alt{order:3;grid-template-columns:minmax(0,1fr)}
+  .giris-alt p{order:2}
+  .adimlar button{font-size:.86rem}
   .alan li{grid-template-columns:minmax(0,1fr);gap:0}
   .olcu strong{font-size:1.7rem}
   .form{grid-template-columns:minmax(0,1fr)}
@@ -540,4 +549,4 @@ section.deneme>.ic{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items
   .kaydir,.videolar.kaydir{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;padding-bottom:8px}
   .kaydir>*{flex:0 0 82%;scroll-snap-align:start}
 }
-@media (prefers-reduced-motion:reduce){#donus>video,#donus-ipucu{transition:none}}
+@media (prefers-reduced-motion:reduce){#donus>video,#donus-ipucu,.giris-sahne>#sahne-tur,.giris-sahne .et{transition:none}}

@@ -5,12 +5,25 @@
 {{- $demolar := partial "bag.html" "/demolar" }}
 {{- $sure := (index site.Data.medya_olcum "hazir-1080").sure }}
 
-<section class="giris" data-santiye-kok>
-  {{- /* Betik yoksa durağan koridor görseli kalır; betik varken canlı sahne çizilir. */}}
-  <noscript>{{ partial "gorsel.html" (dict "dosya" "img/sekil/y01.png" "alt" (i18n "giris.gorselAlt") "sizes" "100vw" "oncelik" true) }}</noscript>
-  <div class="santiye giris-sahne" data-santiye="oto" aria-hidden="true">
-    <canvas></canvas>
-    <svg class="ata" data-ata data-canli data-durum="calisiyor" viewBox="19 23 162 162"></svg>
+<section class="giris">
+  {{- /* Giriş sahnesi (giris.js): ATA CAD'de kurulan arazi bloğunun kareleri. Kaynak CAD deposu Örnekler/Sunum/Site_Arazi_Blogu.acd,
+         film Araclar/SiteKare/blok/kurgu.py. Süreler ve yerler filmden gelir; film değişirse bu sayılar da değişir. */}}
+  {{- $ilk := (resources.Get "img/film/giris-ilk.jpg").Process "webp q82" }}
+  {{- $kur := resources.Get "model/giris-kurulus.mp4" | fingerprint }}
+  {{- $tur := resources.Get "model/giris-tur.mp4" | fingerprint }}
+  <div class="giris-sahne" id="sahne" data-kip="kur" data-bas="0.0,1.5,6.2,9.7,14.2" data-sure="18.9" data-kare="360" data-ata-yer="0.16,0.12 0.24,0.06,0.9,0.27 0.14,0.22,0.86,0.44 0.24,0.06,0.92,0.28 0.8,0.27,0.8,0.08 0.8,0.08" tabindex="0" role="group" aria-label="{{ i18n "sahne.ad" }}">
+    <video id="sahne-kur" src="{{ $kur.RelPermalink }}" poster="{{ $ilk.RelPermalink }}" width="1440" height="952" muted playsinline autoplay preload="auto" aria-hidden="true"></video>
+    <video id="sahne-tur" data-src="{{ $tur.RelPermalink }}" width="1200" height="794" muted playsinline preload="none" aria-hidden="true"></video>
+    {{- range slice
+      (dict "a" 1 "p" 0.12 "x" 0.33 "y" 0.21 "ad" "kazi" "r" "#F08A3C" "say" 16302)
+      (dict "a" 1 "p" 0.8 "x" 0.77 "y" 0.665 "ad" "dolgu" "r" "#3CC6A4" "say" 6454)
+      (dict "a" 2 "p" 0.3 "x" 0.555 "y" 0.622 "ad" "boru" "r" "#7cc0f2")
+      (dict "a" 3 "p" 0.3 "x" 0.528 "y" 0.447 "ad" "yol" "r" "#f2efea")
+      (dict "a" 4 "p" 0.5 "x" 0.625 "y" 0.152 "ad" "yapi" "r" "#f2efea")
+    }}
+    <div class="et" data-a="{{ .a }}" data-p="{{ .p }}" data-x="{{ .x }}" data-y="{{ .y }}"{{ with .say }} data-say="{{ . }}"{{ end }} style="--r:{{ .r | safeCSS }}" aria-hidden="true"><span>{{ i18n (printf "sahne.%s" .ad) }}</span><b>{{ if not .say }}{{ i18n (printf "sahne.%sDeger" .ad) }}{{ end }}</b></div>
+    {{- end }}
+    <svg class="ata" data-ata data-canli data-durum="calisiyor" viewBox="19 23 162 162" aria-hidden="true"></svg>
   </div>
   {{- .Store.Add "sekilNo" 1 }}
   <div class="ic">
@@ -26,7 +39,10 @@
     </div>
     <div class="kunye"><span>{{ i18n "giris.surum" }} {{ site.Params.surum }}</span><span>{{ i18n "giris.isletim" }}</span><span>{{ i18n "giris.arayuz" }}</span></div>
   </div>
-  <div class="ic lejant"><span><i class="kazi"></i>{{ i18n "giris.yarma" }} <b data-a="yarma"></b></span><span><i class="dolgu"></i>{{ i18n "giris.dolgu" }} <b data-a="dolgu"></b></span><span>{{ i18n "sekil" }} {{ .Store.Get "sekilNo" }} · {{ i18n "giris.sekil" }} <b data-a="is"></b></span></div>
+  <div class="ic giris-alt">
+    <p>{{ i18n "sekil" }} {{ .Store.Get "sekilNo" }} · {{ i18n "sahne.not" }} {{ partial "etiket.html" (dict "surum" "1.0.4" "sessiz" true) }}</p>
+    <div class="adimlar" role="group" aria-label="{{ i18n "sahne.adimlar" }}">{{ range slice "araziAdim" "kaziAdim" "altyapiAdim" "yolAdim" "yapiAdim" }}<button type="button">{{ i18n (printf "sahne.%s" .) }}</button>{{ end }}</div>
+  </div>
 </section>
 
 <div class="kurum"><div class="ic">

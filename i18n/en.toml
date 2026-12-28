@@ -39,14 +39,40 @@ other = "Version"
 other = "Windows 10 / 11"
 [giris.arayuz]
 other = "The interface and commands are in Turkish"
-[giris.yarma]
-other = "cut"
-[giris.dolgu]
-other = "fill"
-[giris.sekil]
-other = "animation ·"
-[giris.gorselAlt]
-other = "Road corridor fitted to mountainous terrain, 3D view"
+
+# hero scene (giris.js)
+[sahne.ad]
+other = "A block of terrain built in ATA CAD: excavation, pipeline, road and building appear in turn, then the block makes one full rotation. Use the left and right arrow keys to turn it."
+[sahne.not]
+other = "taken from ATA CAD’s own 3D view"
+[sahne.adimlar]
+other = "Stages of the scene"
+[sahne.araziAdim]
+other = "Terrain"
+[sahne.kaziAdim]
+other = "Earthwork"
+[sahne.altyapiAdim]
+other = "Utilities"
+[sahne.yolAdim]
+other = "Road"
+[sahne.yapiAdim]
+other = "Building"
+[sahne.kazi]
+other = "Cut"
+[sahne.dolgu]
+other = "Fill"
+[sahne.boru]
+other = "Storm drain"
+[sahne.boruDeger]
+other = "Ø1200 · 4.5%"
+[sahne.yol]
+other = "Road"
+[sahne.yolDeger]
+other = "7.40 m · asphalt"
+[sahne.yapi]
+other = "Building"
+[sahne.yapiDeger]
+other = "6 floors · 19.2 m"
 
 # institutions strip
 [kurum.metin]

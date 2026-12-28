@@ -39,14 +39,40 @@ other = "Sürüm"
 other = "Windows 10 / 11"
 [giris.arayuz]
 other = "Türkçe arayüz ve komutlar"
-[giris.yarma]
-other = "yarma"
-[giris.dolgu]
-other = "dolgu"
-[giris.sekil]
-other = "canlandırma ·"
-[giris.gorselAlt]
-other = "Dağlık araziye oturmuş yol koridoru, 3B görünüm"
+
+# giriş sahnesi (giris.js)
+[sahne.ad]
+other = "ATA CAD’de kurulmuş arazi bloğu: kazı, boru hattı, yol ve bina sırayla kurulur, blok bir tur döner. Sol ve sağ ok tuşlarıyla çevrilir."
+[sahne.not]
+other = "görüntü ATA CAD’in 3B görünümünden"
+[sahne.adimlar]
+other = "Sahnenin aşamaları"
+[sahne.araziAdim]
+other = "Arazi"
+[sahne.kaziAdim]
+other = "Kazı"
+[sahne.altyapiAdim]
+other = "Altyapı"
+[sahne.yolAdim]
+other = "Yol"
+[sahne.yapiAdim]
+other = "Yapı"
+[sahne.kazi]
+other = "Kazı"
+[sahne.dolgu]
+other = "Dolgu"
+[sahne.boru]
+other = "Yağmursuyu borusu"
+[sahne.boruDeger]
+other = "Ø1200 · %4,5"
+[sahne.yol]
+other = "Yol"
+[sahne.yolDeger]
+other = "7,40 m · asfalt"
+[sahne.yapi]
+other = "Yapı"
+[sahne.yapiDeger]
+other = "6 kat · 19,2 m"
 
 # kurum şeridi
 [kurum.metin]
