@@ -9,11 +9,12 @@
   // açı -> film anı: karenin ortasına gidilir, iki kare arasında kalınmaz
   function an(v){var n=+v.dataset.kare;return(Math.round(mod(aci)/TUR*n)%n+.5)/+v.dataset.hiz}
   // Film bütün iner ki her açıya beklemeden sarılsın; geçici sunucu hatasında üç kez daha denenir.
-  // Gecikirse o arada inerken oynar, inen film sonra aynı karede yerine geçer.
+  // Gecikirse o arada inerken oynar, inen film sonra aynı karede yerine geçer. Oynayan kopya AYRI sunucudandır (data-akis):
+  // aynı adresi hem oynatıcı hem indirme isteyince biri ötekini bekletiyor (canlıda 12 sn ölçüldü, 2026-12-28).
   function indir(v,oldu,olmadi,n){fetch(v.dataset.src).then(function(r){if(!r.ok)throw 0;return r.blob()}).then(function(b){oldu(URL.createObjectURL(b))}).catch(function(){
     if(n<3)setTimeout(function(){indir(v,oldu,olmadi,n+1)},900*(n+1));else olmadi()})}
   function yukle(ad,bekle){var v=film[ad];if(v._iner)return;v._iner=true;
-    var akis=setTimeout(function(){v.src=v.dataset.src;v.load()},bekle);
+    var akis=setTimeout(function(){v.src=v.dataset.akis;v.load()},bekle);
     indir(v,function(u){clearTimeout(akis);if(v.readyState>=2)takas(ad,u);else{v.src=u;v.load()}},function(){
       if(v.readyState>=2)return;clearTimeout(akis);v._iner=false;
       [].forEach.call(k.querySelectorAll('[data-sec]'),function(x){x.disabled=false;x.setAttribute('aria-pressed',String(x.dataset.sec===etkin))})},0)}
@@ -21,7 +22,7 @@
     var akar=function(){return ad==='butun'&&!dokundu&&!az&&gorunur};
     y.addEventListener('loadeddata',function(){y.addEventListener('seeked',function(){
       film[ad]=y;y.className=v.className;if(akar())y.play().catch(function(){});
-      setTimeout(function(){v.pause();v.remove();y.style.transition=''},120)},{once:true});
+      setTimeout(function(){v.pause();v.remove();v.removeAttribute('src');v.load();y.style.transition=''},120)},{once:true});
       var t=ad==='butun'&&!dokundu?v.currentTime:an(y);y.currentTime=Math.abs(t-y.currentTime)<.001?t+.002:t},{once:true});
     v.after(y);y.load()}
   function hazir(v,f){if(v.readyState>=2)f();else v.addEventListener('loadeddata',f,{once:true})}

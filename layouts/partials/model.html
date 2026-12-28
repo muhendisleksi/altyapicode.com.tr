@@ -13,7 +13,7 @@
       {{ partial "gorsel.html" (dict "dosya" "img/film/pavyon.jpg" "alt" (i18n "model.alt")) }}
       {{- range slice (dict "k" "butun" "n" 360) (dict "k" "ust" "n" 180) (dict "k" "zemin" "n" 180) }}
       {{- $f := resources.Get (printf "model/pavyon-%s.mp4" .k) | fingerprint }}
-      <video data-kat="{{ .k }}" data-src="{{ $f.RelPermalink }}" data-kare="{{ .n }}" data-hiz="20" muted playsinline{{ if eq .k "butun" }} loop{{ end }} preload="none" aria-hidden="true"></video>
+      <video data-kat="{{ .k }}" data-src="{{ $f.RelPermalink }}" data-akis="{{ site.Params.medyaKoku }}pavyon/{{ .k }}.v1.mp4" data-kare="{{ .n }}" data-hiz="20" muted playsinline{{ if eq .k "butun" }} loop{{ end }} preload="none" aria-hidden="true"></video>
       {{- end }}
       <span id="donus-ipucu">{{ i18n "model.ipucu" }}</span>
       <div class="kat-dugme" role="group" aria-label="{{ i18n "model.kat" }}"><button type="button" data-sec="butun" aria-pressed="true">{{ i18n "model.butun" }}</button><button type="button" data-sec="ust" aria-pressed="false">{{ i18n "model.ust" }}</button><button type="button" data-sec="zemin" aria-pressed="false">{{ i18n "model.zemin" }}</button></div></div>
